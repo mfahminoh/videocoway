@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>NE16 · Ring carousel</title>
+<!-- Remake rujukan "Nike Perfumes coming soon" (25 s): baris tajuk pudar masuk satu demi satu, label kecil kekal di kiri atas,
+     nama produk gergasi dipecah dua dengan produk di tengah ("NE[unit]ON"), cincin tebal di belakang membawa varian lain
+     dan berputar ke varian seterusnya, latar bertukar ikut warna varian, nama warna ditaip di kiri bawah, akhirnya semua kabur
+     dan logo/harga muncul di atas. -->
+<style>
+@font-face { font-family: Pop; font-weight: 600; src: url(../../assets/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Pop; font-weight: 700; src: url(../../assets/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Pop; font-weight: 800; src: url(../../assets/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0B2F6B; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+#world { position: absolute; inset: 0; }
+.a { position: absolute; left: 0; top: 0; white-space: nowrap; color: #fff; font-family: Pop; will-change: transform, opacity, filter; }
+#fine { left: 0 !important; width: 1080px; top: 1835px !important; text-align: center; font: 600 22px Pop; color: rgba(255,255,255,.9); }
+</style></head>
+<body><div id="stage"><div id="world"></div>
+<svg width="0" height="0" style="position:absolute"><defs id="defs"></defs></svg>
+<div id="fine" class="a">*Serendah RM20 sebulan. Tertakluk terma &amp; syarat.</div>
+</div>
+<script src="timing.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="../lib/mg.js"></script>
+<script>
+window.READY = Promise.all([
+  document.fonts.load('800 100px Pop'), document.fonts.load('700 60px Pop'), document.fonts.load('600 40px Pop'),
+]).then(async () => {
+const Q = MG.cue, at = MG.at, inv = MG.inv, hump = MG.hump;
+const ST = document.getElementById('stage'), WORLD = document.getElementById('world'), DEFS = document.getElementById('defs'), FINE = document.getElementById('fine');
+const IMG = '../../assets/img/neon-mg-01/';
+/* latar gelap ikut warna unit (teks putih kekal jelas) + cincin versi cerah */
+const COL = [
+  { k: 'peach-pink', n: ['Peach', 'Pink'], bg: '#C9566E', ring: '#EE9AAD', line: '03' },
+  { k: 'mint-green', n: ['Mint', 'Green'], bg: '#2F7D55', ring: '#7FCB9C', line: '04' },
+  { k: 'ciel-blue', n: ['Ciel', 'Blue'], bg: '#2E6EA8', ring: '#86B9E3', line: '05' },
+  { k: 'pebble-gray', n: ['Pebble', 'Gray'], bg: '#1D1F24', ring: '#4A4D55', line: '06' },
+  { k: 'porcelain-white', n: ['Porcelain', 'White'], bg: '#0796CF', ring: '#7FD3F5', line: '07' },
+];
+const NAVY = '#0B4DA2';
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const mixC = (a, b, k) => { const x = hex(a), y = hex(b); return `rgb(${x.map((v, i) => Math.round(mix(v, y[i], k))).join(',')})`; };
+
+let fid = 0;
+function mk(html, parent = WORLD) {
+  const d = document.createElement('div'); d.className = 'a'; d.innerHTML = html; parent.appendChild(d);
+  const id = 'mb' + (fid++);
+  DEFS.insertAdjacentHTML('beforeend', `<filter id="${id}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0 0"/></filter>`);
+  d._blur = DEFS.lastElementChild.firstElementChild; d._fid = id; return d;
+}
+function put(d, { x = 540, y = 960, s = 1, o = 1, bx = 0, by = 0, r = 0, ax = '-50%' } = {}) {
+  d.style.opacity = o; d.style.visibility = o < .002 || s < .002 ? 'hidden' : 'visible';
+  d.style.transform = `translate(${x}px,${y}px) translate(${ax},-50%) scale(${s}) rotate(${r}deg)`;
+  if (bx > .3 || by > .3) { d._blur.setAttribute('stdDeviation', `${bx.toFixed(1)} ${by.toFixed(1)}`); d.style.filter = `url(#${d._fid})`; }
+  else d.style.filter = '';
+}
+const hide = (...ds) => ds.forEach(d => put(d, { o: 0 }));
+const txt = (s, size, w = 800, extra = '', parent) => mk(`<div style="font:${w} ${size}px/1 Pop;${extra}">${s}</div>`, parent);
+
+/* ================= 01: tajuk pudar satu baris demi satu baris ================= */
+const I = ['DAPUR', 'BARU,', 'WARNA BARU'].map(s => txt(s, 92, 800, 'letter-spacing:.06em'));
+function drawIntro(t) {
+  const go = E.in(inv(Q('label') - .1, Q('label') + .35, t));
+  I.forEach((d, i) => { const t0 = at('@01-0.1') + i * .55, u = E.out(inv(t0, t0 + .5, t));
+    const pulse = .55 + .45 * E.out(inv(t0 + .5, t0 + .9, t));   // pudar masuk dua tahap macam rujukan
+    put(d, { x: 540, y: 700 + i * 140 - 600 * go, o: u * pulse * (1 - go), by: 30 * go }); });
+}
+
+/* ================= label kiri atas (ganti "COMING SOON") ================= */
+const label = mk(`<div style="position:relative;text-align:center;font:800 50px/1 Pop;letter-spacing:.04em">
+  <div style="position:absolute;left:30px;right:30px;top:-18px;border-top:4px dashed rgba(255,255,255,.7)"></div>
+  PILIH<br><span style="font-size:62px">WARNA</span>
+  <div style="position:absolute;left:30px;right:30px;bottom:-16px;border-top:4px dashed rgba(255,255,255,.7)"></div></div>`);
+
+/* ================= cincin + unit + "NE [unit] ON" ================= */
+const RC = { x: 830, y: 930, r: 360 };
+const ringSvg = mk(`<svg width="1000" height="1000" viewBox="-500 -500 1000 1000"><circle id="ringC" cx="0" cy="0" r="${RC.r}" fill="none" stroke="#fff" stroke-width="150"/></svg>`);
+const ringC = ringSvg.querySelector('#ringC');
+const small = COL.map(c => mk(`<img src="${IMG}neon-${c.k}.png" style="width:150px;filter:drop-shadow(0 14px 14px rgba(0,0,0,.25))">`));
+const sub = txt('COWAY', 40, 800, 'letter-spacing:.08em');
+const NE = txt('NE', 230, 800, 'letter-spacing:-.02em'), ON = txt('ON', 230, 800, 'letter-spacing:-.02em');
+const heroes = COL.map(c => mk(`<img src="${IMG}neon-${c.k}.png" style="width:330px;filter:drop-shadow(0 30px 30px rgba(0,0,0,.35))">`));
+const names = COL.map(c => mk(`<div style="font:800 110px/1 Pop">${c.n[0]}<br>${c.n[1]}</div>`));
+// indeks warna semasa (pecahan semasa berputar)
+const CT = COL.map(c => at('@' + c.line) - .25);
+function phase(t) {          // pulang [i, k]: warna i, k = 0..1 peralihan dari i-1
+  let i = 0; for (let j = 0; j < CT.length; j++) if (t >= CT[j]) i = j;
+  return [i, E.inOut(inv(CT[i], CT[i] + .5, t))];
+}
+function drawCarousel(t) {
+  const L = Q('label'), r0 = Q('ring'), w0 = Q('word'), spin = Q('spin'), bl = Q('blur');
+  if (t < L - .1) { hide(label, ringSvg, sub, NE, ON, ...small, ...heroes, ...names); return NAVY; }
+  const blur = E.inOut(inv(bl, bl + .6, t));
+  WORLD.style.filter = blur > .01 ? `blur(${28 * blur}px) brightness(${1 - .35 * blur})` : '';
+  // label
+  { const u = E.outQt(inv(L, L + .4, t)); put(label, { x: 200, y: 200 - 60 * (1 - u), o: u, by: 18 * (1 - u) }); }
+  // warna latar & cincin
+  let [ci, k] = t < CT[0] ? [-1, 0] : phase(t);
+  let bg = NAVY, ring = '#5E8FD6';
+  if (ci >= 0) { const prev = ci ? COL[ci - 1] : { bg: NAVY, ring: '#5E8FD6' }; bg = mixC(prev.bg, COL[ci].bg, k); ring = mixC(prev.ring, COL[ci].ring, k); }
+  const sp = E.inOut(inv(spin, spin + 1.6, t));        // babak 08: putaran laju semua warna
+  if (t >= spin) { const j = Math.min(4, Math.floor(sp * 5)); bg = mixC(COL[4].bg, NAVY, E.out(inv(spin, spin + .4, t))); ring = '#5E8FD6'; }
+  ringC.setAttribute('stroke', ring);
+  // cincin masuk dari kanan, kemudian berputar 72° setiap warna
+  const ru = E.outQt(inv(r0, r0 + .7, t));
+  const ang = -40 + 72 * ((ci < 0 ? 0 : ci + k - 1) + 1) * (t >= CT[0]) + 360 * sp + 90 * (1 - ru);
+  put(ringSvg, { x: RC.x + 500 * (1 - ru), y: RC.y, o: ru });
+  // unit kecil atas cincin (warna semasa disembunyikan, ia di tengah)
+  small.forEach((d, i) => {
+    const a = (ang + i * 72 + 150) * Math.PI / 180;
+    const cur = ci === i && t < spin ? 1 - hump(k) * 0 : 0;
+    const hideCur = (ci === i && t < spin) ? 1 - (k < 1 ? 0 : 0) : 0;
+    put(d, { x: RC.x + 500 * (1 - ru) + RC.r * Math.cos(a), y: RC.y + RC.r * Math.sin(a), r: ang * .15 + i * 20, o: ru * (1 - (ci === i && t < spin ? E.out(k) : 0)) });
+  });
+  // "NE" + "ON" (rujukan "LO" + "OP"): huruf masuk dari tengah
+  const wu = E.pop(inv(w0, w0 + .45, t));
+  put(sub, { x: 75, y: 820, ax: '0%', o: E.out(inv(w0 + .2, w0 + .5, t)) });
+  put(NE, { x: mix(540, 70, wu), y: 940, ax: '0%', s: wu, o: t > w0 ? 1 : 0 });
+  put(ON, { x: mix(540, 735, wu), y: 940, ax: '0%', s: wu, o: t > w0 ? 1 : 0 });
+  // unit tengah: warna baru datang dari cincin (kanan atas) dan membesar; lama mengecil ke cincin
+  heroes.forEach((d, i) => {
+    let o = 0, x = 545, y = 950, s = 1, r = 0;
+    if (t < CT[0]) { const u = E.pop(inv(w0 + .1, w0 + .5, t)); if (i === 2) { o = t > w0 + .1 ? 1 : 0; s = u; } }   // ciel dulu, sebelum warna pertama
+    else if (t < spin) {
+      if (i === ci) { o = 1; x = mix(RC.x + 200, 545, k); y = mix(RC.y - 320, 950, k); s = mix(.4, 1, k); r = mix(30, 0, k); }
+      else if (i === (ci ? ci - 1 : 2) ) { o = 1 - k; x = mix(545, RC.x - 120, k); y = mix(950, RC.y + 330, k); s = mix(1, .4, k); r = mix(0, -30, k); }
+    } else { const j = Math.floor(sp * 10) % 5; o = i === j ? 1 : 0; }
+    put(d, { x, y, s, r, o, bx: 0 });
+  });
+  // nama warna kiri bawah, ditaip baris demi baris
+  names.forEach((d, i) => {
+    if (ci !== i || t >= spin) return put(d, { o: 0 });
+    const u = inv(CT[i] + .15, CT[i] + .55, t);
+    d.firstChild.style.clipPath = `inset(0 ${100 - 100 * u}% 0 0)`;
+    put(d, { x: 60, y: 1500, ax: '0%', o: 1, bx: 10 * (1 - u) });
+  });
+  return bg;
+}
+
+/* ================= 08: semua warna ada 3 suhu ================= */
+const T8 = txt('SEMUA WARNA', 70, 800, 'letter-spacing:.06em');
+const chips = [['PANAS', '#E5322D'], ['SEJUK', '#2F8BE6'], ['SUHU BILIK', '#FFFFFF']].map(([s, c]) =>
+  mk(`<div style="background:${c};color:${c === '#FFFFFF' ? '#0B2F6B' : '#fff'};font:800 54px/1 Pop;padding:22px 40px;border-radius:60px;box-shadow:0 8px 0 rgba(0,0,0,.2)">${s}</div>`));
+function drawTemps(t) {
+  const sp = Q('spin'), bl = Q('blur');
+  if (t < sp) return hide(T8, ...chips);
+  const g = E.in(inv(bl - .1, bl + .3, t));
+  const u = E.outQt(inv(sp, sp + .4, t)); put(T8, { x: 540, y: 1470 + 30 * (1 - u), o: u * (1 - g) });
+  chips.forEach((d, i) => { const t0 = at('@08%45') + i * .3; if (t < t0) return put(d, { o: 0 });
+    const [s] = MG.squash(t, t0, { amt: .15 }); put(d, { x: [370, 710, 540][i], y: i === 2 ? 1720 : 1600, s, o: 1 - g }); });
+}
+
+/* ================= 09–10: kabur + logo + harga + CTA (atas WORLD) ================= */
+const over = document.createElement('div'); over.style.cssText = 'position:absolute;inset:0'; ST.insertBefore(over, FINE);
+const logo = mk(`<img src="${IMG}coway-logo-white.png" style="width:440px">`, over);
+const neonT = txt('NEON', 80, 800, 'letter-spacing:.1em', over);
+const ser = txt('Serendah', 64, 700, '', over);
+const rm = mk(`<div style="font:800 280px/1 Pop;letter-spacing:-.03em">RM20<span style="font-size:110px;vertical-align:top">*</span></div>`, over);
+const bln = txt('SEBULAN', 64, 700, 'letter-spacing:.12em', over);
+const pills = ['Hantar &amp; pasang percuma', 'Sepantas 3 hari bekerja'].map(s =>
+  mk(`<div style="background:rgba(255,255,255,.16);border:3px solid rgba(255,255,255,.7);font:700 46px/1 Pop;padding:20px 40px;border-radius:60px">${s}</div>`, over));
+const btn = mk(`<div style="display:flex;align-items:center;gap:22px;background:#25D366;border-radius:70px;padding:26px 60px;box-shadow:0 10px 0 #128C4A">
+  <svg width="64" height="64" viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.3-.3-.4-.7-.6z"/></svg>
+  <span style="font:800 66px/1 Pop;color:#fff">WhatsApp saya</span></div>`, over);
+const pick = txt('pilih warna awak', 50, 700, 'opacity:.95', over);
+function drawEnd(t) {
+  const bl = Q('blur'), pr = Q('price'), b = Q('btn');
+  if (t < bl + .2) return hide(logo, neonT, ser, rm, bln, ...pills, btn, pick);
+  const lu = E.outQt(inv(bl + .2, bl + .7, t)), up = E.inOut(inv(pr - .5, pr, t));
+  put(logo, { x: 540, y: mix(860, 300, up), o: lu, s: mix(1.1, .8, up) });
+  put(neonT, { x: 540, y: mix(1000, 400, up), o: E.outQt(inv(bl + .4, bl + .8, t)) * 1 });
+  const v = E.outQt(inv(pr, pr + .3, t)); put(ser, { x: 540, y: 560 + 20 * (1 - v), o: v });
+  if (t < pr + .1) put(rm, { o: 0 }); else { const u = inv(pr + .1, pr + .3, t);
+    put(rm, { x: 540, y: 760, s: mix(1.8, 1, E.outQt(u)) * (1 + .05 * hump(inv(pr + .26, pr + .46, t))), o: E.out(inv(pr + .1, pr + .18, t)), by: 22 * (1 - u) }); }
+  const w = E.outQt(inv(pr + .4, pr + .7, t)); put(bln, { x: 540, y: 960 + 20 * (1 - w), o: w });
+  pills.forEach((d, i) => { const t0 = at('@09%' + [45, 70][i]); const [s] = t > t0 ? MG.squash(t, t0, { amt: .12 }) : [0];
+    put(d, { x: 540, y: 1120 + i * 120, s, o: t > t0 ? 1 : 0 }); });
+  if (t < b) hide(btn, pick); else { const [s] = MG.squash(t, b, { amt: .18 });
+    put(btn, { x: 540, y: 1420 + (t > b + .6 ? 6 * Math.sin((t - b) * 4) : 0), s });
+    const q = E.outQt(inv(b + .3, b + .6, t)); put(pick, { x: 540, y: 1560 + 20 * (1 - q), o: q }); }
+}
+
+await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+MG.run(t => {
+  drawIntro(t);
+  const bg = drawCarousel(t);
+  ST.style.background = bg;
+  drawTemps(t);
+  drawEnd(t);
+}, { caption: false });
+});
+</script>
+</body></html>

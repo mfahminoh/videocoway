@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>NE15 · Kinetic bubble</title>
+<!-- Remake rujukan "Lacto Calamine body wash" (29 s): latar hijau rata + corak heksagon pudar + gelembung molekul,
+     soalan masalah dibina perkataan demi perkataan (kabur gerak), "CUBA NI" -> nama produk disusun berulang memenuhi skrin,
+     produk jatuh di depan nama, 4 kelebihan dalam bulatan bercahaya (tajuk + satu baris), bulatan bergulung ke satu baris,
+     produk terapung dengan percikan air, gambar gaya hidup + tajuk tulisan tangan, kabur ke logo. -->
+<style>
+@font-face { font-family: Pop; font-weight: 600; src: url(../../assets/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Pop; font-weight: 700; src: url(../../assets/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Pop; font-weight: 800; src: url(../../assets/fonts/Poppins-ExtraBold.ttf); }
+@font-face { font-family: Hand; src: url(../../assets/fonts/Pacifico-Regular.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #63CF8E; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: linear-gradient(180deg, #74D99A 0%, #5BC985 100%); }
+.a { position: absolute; left: 0; top: 0; white-space: nowrap; color: #fff; font-family: Pop; will-change: transform, opacity, filter; }
+#bg { position: absolute; inset: 0; }
+#fine { left: 0 !important; width: 1080px; top: 1835px !important; text-align: center; font: 600 22px Pop; color: rgba(255,255,255,.9); }
+</style></head>
+<body><div id="stage">
+<svg id="bg" width="1080" height="1920" viewBox="0 0 1080 1920"><defs id="defs">
+  <pattern id="hex" width="180" height="312" patternUnits="userSpaceOnUse">
+    <path d="M90 0 L180 52 L180 156 L90 208 L0 156 L0 52 Z M90 208 L90 312" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="5"/></pattern>
+  <radialGradient id="bub" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity=".08"/><stop offset=".92" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></radialGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset=".62" stop-color="#fff" stop-opacity=".95"/><stop offset=".8" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#hex)" transform="translate(-40 60)"/>
+<path d="M0 1500 L120 1430 L240 1500 L240 1640 L120 1710 L0 1640 Z" fill="#fff" fill-opacity=".14"/>
+<path d="M0 1720 L80 1675 L160 1720 L160 1810 L80 1855 L0 1810 Z" fill="#fff" fill-opacity=".10"/>
+</svg>
+<div id="fine" class="a">*Serendah RM20 sebulan. Tertakluk terma &amp; syarat.</div>
+</div>
+<script src="timing.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="../lib/mg.js"></script>
+<script>
+window.READY = Promise.all([
+  document.fonts.load('800 100px Pop'), document.fonts.load('700 60px Pop'), document.fonts.load('600 40px Pop'), document.fonts.load('400 100px Hand'),
+]).then(async () => {
+const Q = MG.cue, at = MG.at, inv = MG.inv, hump = MG.hump;
+const ST = document.getElementById('stage'), DEFS = document.getElementById('defs'), FINE = document.getElementById('fine');
+const IMG = '../../assets/img/neon-mg-01/';
+const INK = '#1E6B45';
+
+let fid = 0;
+function mk(html) {
+  const d = document.createElement('div'); d.className = 'a'; d.innerHTML = html; ST.insertBefore(d, FINE);
+  const id = 'mb' + (fid++);
+  DEFS.insertAdjacentHTML('beforeend', `<filter id="${id}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0 0"/></filter>`);
+  d._blur = DEFS.lastElementChild.firstElementChild; d._fid = id; return d;
+}
+function put(d, { x = 540, y = 960, s = 1, o = 1, bx = 0, by = 0, r = 0 } = {}) {
+  d.style.opacity = o; d.style.visibility = o < .002 || s < .002 ? 'hidden' : 'visible';
+  d.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s}) rotate(${r}deg)`;
+  if (bx > .3 || by > .3) { d._blur.setAttribute('stdDeviation', `${bx.toFixed(1)} ${by.toFixed(1)}`); d.style.filter = `url(#${d._fid})`; }
+  else d.style.filter = '';
+}
+const hide = (...ds) => ds.forEach(d => put(d, { o: 0 }));
+const txt = (s, size, w = 800, extra = '') => mk(`<div style="font:${w} ${size}px/1 Pop;text-align:center;${extra}">${s}</div>`);
+/* perkataan masuk: kabur mendatar -> tajam (rujukan "ROUGH," -> "BUMPY SKIN?") */
+function wordIn(d, t, t0, x, y, { dur = .3, go = 0 } = {}) {
+  if (t < t0) return put(d, { o: 0 });
+  const u = E.outQt(inv(t0, t0 + dur, t));
+  put(d, { x: x - 1100 * go, y: y + 20 * (1 - u), o: u * (1 - go), bx: 26 * (1 - u) + 80 * go });
+}
+const goOut = (t, t0, d = .3) => E.in(inv(t0, t0 + d, t));
+
+/* ---------- gelembung molekul (ganti gelembung molekul rujukan dengan titis air) ---------- */
+const BUB = s => `<svg width="${s}" height="${s}" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="url(#bub)"/>
+  <path d="M50 26 C42 40 34 49 34 58 A16 16 0 0 0 66 58 C66 49 58 40 50 26 Z" fill="#fff" fill-opacity=".55"/></svg>`;
+const bubbles = [[960, 1500, 230, 0], [70, 980, 110, 1.3], [990, 420, 140, 2.1], [110, 300, 80, 3.3], [930, 1050, 90, 4.2]]
+  .map(([x, y, s, ph]) => ({ d: mk(BUB(s)), x, y, ph }));
+function drawBubbles(t, o = 1) {
+  bubbles.forEach(b => put(b.d, { x: b.x + 14 * Math.sin(t * .7 + b.ph), y: b.y + 22 * Math.sin(t * .55 + b.ph), s: 1 + .04 * Math.sin(t * 1.3 + b.ph),
+    o: o * E.out(inv(-.4 + b.ph * .15, .2 + b.ph * .15, t)) }));
+}
+
+/* ================= 01–03: soalan masalah ================= */
+const H1a = txt('PENAT', 150), H1b = txt('JERANG AIR?', 128);
+const H2 = ['TUNGGU SEJUK,', 'ISI BOTOL,', 'MASUK PETI?'].map(s => txt(s, 112));
+const H3a = txt('KALAU MACAM TU', 64, 700), H3b = txt('KENA', 170), H3c = txt('CUBA NI', 170);
+function drawHook(t) {
+  const g1 = goOut(t, at('@02-0.2')), g2 = goOut(t, at('@03-0.25')), g3 = goOut(t, Q('stack') - .2, .2);
+  wordIn(H1a, t, at('@01-0.15'), 540, 820, { go: g1 }); wordIn(H1b, t, at('@01%35'), 540, 990, { go: g1 });
+  H2.forEach((d, i) => wordIn(d, t, at('@02') + [0, .62, 1.3][i], 540, 760 + i * 150, { go: g2 }));
+  wordIn(H3a, t, at('@03-0.1'), 540, 700, { go: g3 }); wordIn(H3b, t, at('@03%35'), 540, 870, { go: g3 }); wordIn(H3c, t, at('@03%60'), 540, 1040, { go: g3 });
+}
+
+/* ================= 04: NEON disusun 5 kali -> nama + produk jatuh ================= */
+const stack = Array.from({ length: 5 }, () => txt('NEON', 240));
+const brand = mk(`<img src="${IMG}coway-logo-white.png" style="width:340px">`);
+const big1 = txt('NEON', 300, 800, 'letter-spacing:.02em');
+const unit = mk(`<img src="${IMG}neon-mint-green.png" style="width:470px;filter:drop-shadow(0 40px 40px rgba(20,80,50,.35))">`);
+function drawName(t) {
+  const s0 = Q('stack'), n0 = Q('name'), u0 = Q('drop'), ex = Q('unitOut');
+  stack.forEach((d, i) => { const t0 = s0 + Math.abs(i - 2) * .05;
+    if (t < t0 || t > n0) return put(d, { o: 0 });
+    const u = E.outQt(inv(t0, t0 + .16, t)); put(d, { x: 540, y: 590 + i * 195, s: mix(1.4, 1, u), o: u, by: 14 * (1 - u) }); });
+  const gx = goOut(t, ex, .35);
+  if (t < n0) hide(brand, big1); else {
+    const u = E.pop(inv(n0, n0 + .4, t));
+    put(brand, { x: 540, y: 560 - 700 * gx, s: u, o: 1 - gx });
+    put(big1, { x: 540, y: 820 - 700 * gx, s: mix(1.25, 1, E.outQt(inv(n0, n0 + .25, t))), o: E.out(inv(n0, n0 + .12, t)) * (1 - gx), by: 30 * gx });
+  }
+  if (t < u0) return put(unit, { o: 0 });
+  const fall = E.in(inv(u0, u0 + .32, t)), land = t - u0 - .32;
+  const bounce = land > 0 ? -40 * Math.exp(-6 * land) * Math.abs(Math.sin(9 * land)) : 0;
+  put(unit, { x: 540 + 900 * gx, y: mix(-500, 1180, fall) + bounce - 200 * gx, r: 25 * gx, o: 1 - gx, by: 30 * (1 - fall) * (land < 0) });
+}
+
+/* ================= 05–08: 4 kelebihan dalam bulatan ================= */
+const ICON = {
+  nanotrap: `<img src="${IMG}coway-nanotrap-filter.png" style="height:120px">`,
+  suhu: `<svg width="130" height="130" viewBox="0 0 130 130">${[['#E5322D', 30], ['#2F8BE6', 65], ['#9AD7B2', 100]].map(([c, x]) =>
+    `<path d="M${x} 32 C${x - 9} 50 ${x - 18} 62 ${x - 18} 74 A18 18 0 0 0 ${x + 18} 74 C${x + 18} 62 ${x + 9} 50 ${x} 32 Z" fill="${c}"/>`).join('')}</svg>`,
+  warna: `<svg width="130" height="130" viewBox="0 0 130 130">${['#F0D4D9', '#CBD8C8', '#BDD6E2', '#48494E', '#F1F1F1'].map((c, i) => {
+    const a = -Math.PI / 2 + i * 2 * Math.PI / 5; return `<circle cx="${65 + 36 * Math.cos(a)}" cy="${65 + 36 * Math.sin(a)}" r="20" fill="${c}" stroke="#d8e8dd" stroke-width="3"/>`; }).join('')}</svg>`,
+  heart: `<img src="${IMG}coway-heart-service-logo-large.png" style="width:128px">`,
+};
+const FEAT = [
+  { k: 'nanotrap', h: 'Penapis Nanotrap', s: 'tapis air paip terus dari sinki', line: '05' },
+  { k: 'suhu', h: 'Panas, sejuk, suhu bilik', s: 'satu tekan je', line: '06' },
+  { k: 'warna', h: '5 pilihan warna', s: 'pilih ikut tema dapur', line: '07' },
+  { k: 'heart', h: 'Servis HEART', s: 'juruteknik datang ke rumah', line: '08' },
+];
+const circ = k => mk(`<div style="position:relative;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle,#fff 0 60%,rgba(255,255,255,.35) 70%,rgba(255,255,255,0) 76%);
+  display:flex;align-items:center;justify-content:center"><div style="width:178px;height:178px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 6px #BFEBD0;
+  display:flex;align-items:center;justify-content:center;overflow:hidden">${ICON[k]}</div></div>`);
+const feats = FEAT.map(f => ({ ...f, c: circ(f.k),
+  h1: mk(`<div style="font:800 52px/1.1 Pop">${f.h}</div>`), s1: mk(`<div style="font:600 36px/1.2 Pop;opacity:.95">${f.s}</div>`) }));
+const ROW = i => 330 + i * 300;
+function drawFeats(t) {
+  const roll = Q('roll'), r9 = E.inOut(inv(roll, roll + .7, t)), fade = goOut(t, Q('life') - .25, .25);
+  feats.forEach((f, i) => {
+    const t0 = Math.max(at('@' + f.line) - .1, Q('unitOut') + .3);
+    if (t < t0 || fade >= 1) return hide(f.c, f.h1, f.s1);
+    const [s, k] = MG.squash(t, t0, { amt: .12 });
+    // bulatan bergulung ke satu baris di atas (rujukan 15–17 s)
+    const x = mix(190, 210 + i * 220, r9), y = mix(ROW(i), 300, r9), sc = mix(1, .72, r9);
+    put(f.c, { x, y, s: s * sc, r: 360 * r9 * (i % 2 ? -1 : 1) * 0, o: 1 - fade });
+    const a = E.outQt(inv(t0 + .15, t0 + .5, t)), b = E.outQt(inv(t0 + .35, t0 + .7, t)), tx = 360;
+    const hx = f.h1.firstChild.offsetWidth / 2;
+    put(f.h1, { x: tx + hx + 40 * (1 - a) - 400 * r9, y: ROW(i) - 30, o: a * (1 - E.out(inv(roll - .2, roll + .1, t))), bx: 18 * (1 - a) });
+    put(f.s1, { x: tx + f.s1.firstChild.offsetWidth / 2 + 40 * (1 - b), y: ROW(i) + 34, o: b * (1 - E.out(inv(roll - .25, roll, t))), bx: 18 * (1 - b) });
+  });
+}
+
+/* ================= 09: produk terapung + percikan air ================= */
+const splash = mk(`<svg width="1000" height="900" viewBox="-500 -450 1000 900" id="spl"></svg>`);
+const unit2 = mk(`<img src="${IMG}neon-mint-green.png" style="width:520px;filter:drop-shadow(0 40px 40px rgba(20,80,50,.35))">`);
+const SPL = splash.querySelector('svg');
+const rng = MG.rng(15);
+const DR = Array.from({ length: 46 }, () => ({ a: rng() * Math.PI * 2, v: 260 + rng() * 260, r: 5 + rng() * 13, side: rng() < .5 ? -1 : 1 }));
+const drEl = DR.map(d => MG.svg('ellipse', { rx: d.r, ry: d.r * 1.3, fill: '#fff', 'fill-opacity': .85 }, SPL));
+const arcs = [-1, 1].map(sd => MG.svg('path', { d: `M${sd * 120} 200 C${sd * 400} 60 ${sd * 440} -140 ${sd * 330} -300`, fill: 'none', stroke: '#fff', 'stroke-width': 22, 'stroke-linecap': 'round', 'stroke-opacity': .7 }, SPL));
+const tagline = txt('Air siap, satu tekan.', 74, 800);
+function drawFloat(t) {
+  const a = Q('float'), sp = Q('splash'), ex = Q('life') - .3;
+  if (t < a - .1 || t > ex + .4) return hide(unit2, splash, tagline);
+  const u = E.outQt(inv(a, a + .6, t)), g = goOut(t, ex, .35);
+  put(unit2, { x: 540, y: mix(1500, 1050, u) + 16 * Math.sin((t - a) * 2.2), r: mix(-12, -4, u) + 3 * Math.sin((t - a) * 1.6), o: E.out(inv(a, a + .2, t)) * (1 - g), by: 20 * (1 - u) });
+  const k = inv(sp, sp + .9, t);
+  put(splash, { x: 540, y: 1050, o: (t > sp) * (1 - E.in(inv(sp + .7, sp + 1.1, t))) * (1 - g) });
+  DR.forEach((d, i) => { const dist = d.v * E.outQt(k), x = Math.cos(d.a) * dist * 1.2, y = Math.sin(d.a) * dist * .8 + 300 * k * k;
+    drEl[i].setAttribute('cx', x); drEl[i].setAttribute('cy', y); });
+  arcs.forEach(p => { p.setAttribute('stroke-dasharray', '700'); p.setAttribute('stroke-dashoffset', 700 * (1 - E.outQt(inv(sp, sp + .4, t))) - 700 * E.in(inv(sp + .45, sp + .9, t))); });
+  const v = E.outQt(inv(a + .3, a + .7, t));
+  put(tagline, { x: 540, y: 1540 + 30 * (1 - v), o: v * (1 - g) });
+}
+
+/* ================= 10–11: gaya hidup + tulisan tangan, kemudian kabur ke logo ================= */
+const life = mk(`<div style="width:1080px;height:1920px;background:url(${IMG}c_lifestyle.png) center 62%/cover"></div>`);
+const ban = mk(`<div style="background:#1E9E5A;color:#fff;font:700 40px/1 Pop;padding:18px 36px;border-radius:12px">Hantar &amp; pasang percuma</div>`);
+const scr1 = mk(`<div style="font:400 120px/1.05 Hand;color:${INK};text-align:center">serendah</div>`);
+const scr2 = mk(`<div style="font:800 190px/1 Pop;color:${INK};letter-spacing:-.02em">RM20<span style="font-size:80px;vertical-align:top">*</span></div>`);
+const scr3 = mk(`<div style="font:400 92px/1 Hand;color:${INK}">sebulan</div>`);
+const fast = mk(`<div style="background:#fff;color:${INK};font:800 46px/1 Pop;padding:22px 40px;border-radius:60px;box-shadow:0 10px 30px rgba(0,0,0,.18)">Pasang sepantas 3 hari bekerja</div>`);
+const endBg = mk(`<div style="width:1080px;height:1920px;background:#fff"></div>`);
+const logo = mk(`<img src="${IMG}coway-logo-blue.png" style="width:560px">`);
+const nn = mk(`<div style="font:800 86px/1 Pop;color:#0B2F6B;letter-spacing:.06em">NEON</div>`);
+const btn = mk(`<div style="display:flex;align-items:center;gap:22px;background:#25D366;border-radius:70px;padding:26px 60px;box-shadow:0 10px 0 #128C4A">
+  <svg width="64" height="64" viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.3-.3-.4-.7-.6z"/></svg>
+  <span style="font:800 66px/1 Pop;color:#fff">WhatsApp saya</span></div>`);
+/* tulisan tangan "ditulis": dedah kiri -> kanan dengan clip-path */
+const write = (d, t, t0, dur) => { const u = inv(t0, t0 + dur, t); d.firstChild.style.clipPath = `inset(-20% ${100 - 100 * u}% -20% 0)`; };
+function drawLife(t) {
+  const l = Q('life'), e = Q('end');
+  if (t < l - .05) return hide(life, ban, scr1, scr2, scr3, fast, endBg, logo, nn, btn);
+  const zin = E.outQt(inv(l, l + .5, t));
+  const blurOut = inv(e - .4, e + .1, t);
+  put(life, { x: 540, y: 960 + 1920 * (1 - zin), s: 1.0 + .03 * (t - l) / 5, by: 40 * (1 - zin) });
+  life.style.filter = blurOut > 0 ? `blur(${24 * blurOut}px)` : '';
+  const pop = (d, t0, y) => { const u = E.pop(inv(t0, t0 + .4, t)); put(d, { x: 540, y, s: u, o: (t > t0) * (1 - blurOut) }); };
+  pop(ban, l + .35, 140);
+  put(scr1, { x: 540, y: 290, o: (t > l + .5) * (1 - blurOut) }); write(scr1, t, l + .5, .6);
+  const v = E.outQt(inv(l + 1.0, l + 1.3, t)); put(scr2, { x: 540, y: 450 + 30 * (1 - v), o: v * (1 - blurOut) });
+  put(scr3, { x: 540, y: 600, o: (t > l + 1.3) * (1 - blurOut) }); write(scr3, t, l + 1.3, .5);
+  pop(fast, Q('fast'), 1540);
+  // kabur ke putih + logo (rujukan 25–29 s)
+  const w = E.inOut(inv(e - .1, e + .4, t));
+  put(endBg, { o: w });
+  const lu = E.outQt(inv(e + .2, e + .7, t));
+  put(logo, { x: 540, y: 780, o: lu, s: mix(.92, 1, lu) });
+  put(nn, { x: 540, y: 930, o: E.outQt(inv(e + .4, e + .8, t)) });
+  const b = Q('btn');
+  if (t < b) put(btn, { o: 0 }); else { const [s] = MG.squash(t, b, { amt: .18 }); put(btn, { x: 540, y: 1220 + (t > b + .6 ? 6 * Math.sin((t - b) * 4) : 0), s }); }
+  FINE.style.color = w > .5 ? '#0B2F6B' : (t > l ? '#fff' : 'rgba(255,255,255,.9)');
+  FINE.style.textShadow = t > l && w < .5 ? '0 1px 4px rgba(0,0,0,.5)' : '';
+}
+
+await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+MG.run(t => {
+  drawBubbles(t, 1 - E.out(inv(Q('life'), Q('life') + .4, t)));
+  drawHook(t);
+  drawName(t);
+  drawFeats(t);
+  drawFloat(t);
+  drawLife(t);
+}, { caption: false });
+});
+</script>
+</body></html>

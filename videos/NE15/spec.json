@@ -1,0 +1,164 @@
+{
+ "slug": "penat-jerang-air-kinetic-green",
+ "player": "mg",
+ "mg": "custom-kinetic-bubble",
+ "voice": "Aoede",
+ "style": "Say in Malaysian Malay, as a warm cheerful young Malaysian mother chatting with a friend, fairly quick, smiling",
+ "bpm": 112,
+ "cues": {
+  "stack": "@04-0.15",
+  "name": "@04%45",
+  "drop": "@04%60",
+  "unitOut": "@05%40",
+  "roll": "@09-0.3",
+  "float": "@09-0.1",
+  "splash": "@09%40",
+  "life": "@10-0.1",
+  "fast": "@11",
+  "end": "@11%70",
+  "btn": "@11e"
+ },
+ "sfx": [
+  [
+   "whoosh",
+   "@01-0.15",
+   0.18
+  ],
+  [
+   "whoosh",
+   "@01%35",
+   0.18
+  ],
+  [
+   "whoosh",
+   "@02",
+   0.15
+  ],
+  [
+   "whoosh",
+   "@02+0.62",
+   0.15
+  ],
+  [
+   "whoosh",
+   "@02+1.3",
+   0.15
+  ],
+  [
+   "whoosh",
+   "@03-0.1",
+   0.15
+  ],
+  [
+   "impact",
+   "@03%35",
+   0.25
+  ],
+  [
+   "impact",
+   "@03%60",
+   0.3
+  ],
+  [
+   "tick",
+   "stack",
+   0.2
+  ],
+  [
+   "tick",
+   "stack+0.05",
+   0.2
+  ],
+  [
+   "tick",
+   "stack+0.1",
+   0.2
+  ],
+  [
+   "impact",
+   "name",
+   0.35
+  ],
+  [
+   "thud",
+   "drop+0.32",
+   0.35
+  ],
+  [
+   "whoosh",
+   "unitOut",
+   0.2
+  ],
+  [
+   "pop",
+   "unitOut+0.3",
+   0.28,
+   800
+  ],
+  [
+   "pop",
+   "@06-0.1",
+   0.28,
+   900
+  ],
+  [
+   "pop",
+   "@07-0.1",
+   0.28,
+   1000
+  ],
+  [
+   "pop",
+   "@08-0.1",
+   0.28,
+   1100
+  ],
+  [
+   "whoosh",
+   "roll",
+   0.2
+  ],
+  [
+   "shimmer",
+   "float",
+   0.12
+  ],
+  [
+   "whoosh",
+   "splash",
+   0.25
+  ],
+  [
+   "whoosh",
+   "life",
+   0.22
+  ],
+  [
+   "chime",
+   "life+1.0",
+   0.15
+  ],
+  [
+   "pop",
+   "fast",
+   0.28,
+   900
+  ],
+  [
+   "whoosh",
+   "end-0.1",
+   0.18
+  ],
+  [
+   "pop",
+   "btn",
+   0.32,
+   800
+  ],
+  [
+   "shimmer",
+   "btn+0.1",
+   0.1
+  ]
+ ]
+}

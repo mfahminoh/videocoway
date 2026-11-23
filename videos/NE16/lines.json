@@ -1,0 +1,12 @@
+[
+ {"id": "01", "text": "Dapur baru. Warna baru.", "cap": "Dapur baru. *Warna baru.*"},
+ {"id": "02", "text": "Coway Neon ada lima warna. Pilih yang mana satu?", "cap": "*Coway NeoN* ada *5 warna*. Pilih yang mana?"},
+ {"id": "03", "text": "Peach Pink, lembut untuk dapur pastel.", "cap": "*Peach Pink*, lembut untuk dapur pastel."},
+ {"id": "04", "text": "Mint Green, segar macam pagi.", "cap": "*Mint Green*, segar macam pagi."},
+ {"id": "05", "text": "Ciel Blue, tenang je mata tengok.", "cap": "*Ciel Blue*, tenang je mata tengok."},
+ {"id": "06", "text": "Pebble Gray, gelap dan kemas.", "cap": "*Pebble Gray*, gelap dan kemas."},
+ {"id": "07", "text": "Porcelain White, masuk dengan semua dapur.", "cap": "*Porcelain White*, masuk dengan semua dapur."},
+ {"id": "08", "text": "Semua warna ada panas, sejuk, suhu bilik.", "cap": "Semua warna: *panas, sejuk, suhu bilik*."},
+ {"id": "09", "text": "Serendah dua puluh ringgit sebulan. Hantar dan pasang percuma, sepantas tiga hari bekerja.", "cap": "Serendah *RM20 sebulan*. Hantar & pasang *percuma*."},
+ {"id": "10", "text": "WhatsApp saya, pilih warna awak.", "cap": "WhatsApp saya, *pilih warna awak*."}
+]

@@ -1,0 +1,13 @@
+[
+ {"id": "01", "text": "Penat jerang air?", "cap": "*Penat jerang air?*"},
+ {"id": "02", "text": "Tunggu sejuk, isi botol, masuk peti?", "cap": "Tunggu sejuk, isi botol, *masuk peti?*"},
+ {"id": "03", "text": "Kalau macam tu, awak kena cuba ni.", "cap": "Kalau macam tu, awak *kena cuba ni*."},
+ {"id": "04", "text": "Coway Neon.", "cap": "*Coway NeoN*."},
+ {"id": "05", "text": "Satu, ada penapis Nanotrap.", "cap": "Ada penapis *Nanotrap*."},
+ {"id": "06", "text": "Dua, panas, sejuk, suhu bilik. Satu tekan je.", "cap": "Panas, sejuk, suhu bilik. *Satu tekan je.*"},
+ {"id": "07", "text": "Tiga, lima pilihan warna, ikut tema dapur.", "cap": "*5 pilihan warna*, ikut tema dapur."},
+ {"id": "08", "text": "Empat, servis HEART, juruteknik datang ke rumah.", "cap": "Servis *HEART*, juruteknik datang ke rumah."},
+ {"id": "09", "text": "Air siap, satu tekan.", "cap": "Air siap, *satu tekan*."},
+ {"id": "10", "text": "Serendah dua puluh ringgit sebulan. Hantar dan pasang percuma.", "cap": "Serendah *RM20 sebulan*. Hantar & pasang *percuma*."},
+ {"id": "11", "text": "Pasang sepantas tiga hari bekerja. WhatsApp saya.", "cap": "Pasang sepantas *3 hari bekerja*. WhatsApp saya."}
+]

@@ -1,0 +1,193 @@
+{
+ "slug": "satu-tekan-siap-hero-gradient",
+ "player": "mg",
+ "mg": "custom-hero-gradient",
+ "voice": "Orus",
+ "style": "Say in Malaysian Malay, as a friendly and confident young man on TikTok, relaxed and fairly quick, smiling",
+ "bpm": 124,
+ "cues": {
+  "in": "@01-0.25",
+  "big": "@01%15",
+  "sub": "@01%55",
+  "out1": "@02-0.3",
+  "type1": "@02",
+  "slam1": "@02%62",
+  "out2": "@03-0.35",
+  "plus": "@03-0.2",
+  "type2": "@03%12",
+  "slam2": "@03%50",
+  "out3": "@04-0.3",
+  "type3": "@04",
+  "slam3": "@04%30",
+  "sub3": "@04%58",
+  "out4": "@05-0.3",
+  "line": "@05-0.15",
+  "price": "@05%12",
+  "btn": "@05%62"
+ },
+ "sfx": [
+  [
+   "whoosh",
+   "in",
+   0.25
+  ],
+  [
+   "impact",
+   "big",
+   0.32
+  ],
+  [
+   "pop",
+   "sub",
+   0.2,
+   900
+  ],
+  [
+   "whoosh",
+   "out1",
+   0.2
+  ],
+  [
+   "tick",
+   "type1",
+   0.18
+  ],
+  [
+   "tick",
+   "type1+0.14",
+   0.18
+  ],
+  [
+   "tick",
+   "type1+0.28",
+   0.18
+  ],
+  [
+   "tick",
+   "type1+0.42",
+   0.18
+  ],
+  [
+   "impact",
+   "slam1",
+   0.3
+  ],
+  [
+   "whoosh",
+   "out2",
+   0.2
+  ],
+  [
+   "pop",
+   "plus",
+   0.3,
+   800
+  ],
+  [
+   "tick",
+   "type2",
+   0.18
+  ],
+  [
+   "tick",
+   "type2+0.14",
+   0.18
+  ],
+  [
+   "tick",
+   "type2+0.28",
+   0.18
+  ],
+  [
+   "impact",
+   "slam2",
+   0.3
+  ],
+  [
+   "pop",
+   "slam2+0.35",
+   0.2,
+   900
+  ],
+  [
+   "pop",
+   "slam2+0.42",
+   0.2,
+   1000
+  ],
+  [
+   "pop",
+   "slam2+0.49",
+   0.2,
+   1100
+  ],
+  [
+   "pop",
+   "slam2+0.56",
+   0.2,
+   1200
+  ],
+  [
+   "pop",
+   "slam2+0.63",
+   0.2,
+   1300
+  ],
+  [
+   "whoosh",
+   "out3",
+   0.2
+  ],
+  [
+   "tick",
+   "type3",
+   0.18
+  ],
+  [
+   "tick",
+   "type3+0.14",
+   0.18
+  ],
+  [
+   "tick",
+   "type3+0.28",
+   0.18
+  ],
+  [
+   "impact",
+   "slam3",
+   0.3
+  ],
+  [
+   "whoosh",
+   "out4",
+   0.2
+  ],
+  [
+   "whoosh",
+   "line",
+   0.2
+  ],
+  [
+   "impact",
+   "price",
+   0.4
+  ],
+  [
+   "chaching",
+   "price+0.05",
+   0.08
+  ],
+  [
+   "pop",
+   "btn",
+   0.32,
+   800
+  ],
+  [
+   "shimmer",
+   "btn+0.1",
+   0.1
+  ]
+ ]
+}

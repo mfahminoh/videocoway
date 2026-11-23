@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>NE14 · Hero gradient</title>
+<!-- Remake rujukan "One A Day 50+" (10 s): latar gradien satu warna, produk masuk dari kanan, angka gergasi di sebelah produk,
+     ciri ditaip perkataan demi perkataan, kata kunci besar menghentak masuk dengan kabur gerak, "+" seorang diri sebagai
+     penyambung, elemen kecil terapung (titis air ganti gummy), penutup barisan produk + harga. Penafian kecil sentiasa di bawah. -->
+<style>
+@font-face { font-family: Pop; font-weight: 500; src: url(../../assets/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Pop; font-weight: 600; src: url(../../assets/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Pop; font-weight: 700; src: url(../../assets/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Pop; font-weight: 800; src: url(../../assets/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background: radial-gradient(120% 80% at 20% 15%, #2EB8EE 0%, #01A7E1 35%, #0B6FC0 75%, #0B4DA2 100%); }
+.a { position: absolute; left: 0; top: 0; white-space: nowrap; color: #fff; font-family: Pop; will-change: transform, opacity, filter; }
+.c { transform-origin: 0 0; }
+#logo { left: 820px; top: 88px; width: 200px; }
+#fine { left: 0; width: 1080px; top: 1800px; text-align: center; font: 500 24px Pop; color: rgba(255,255,255,.85); }
+.unit { position: absolute; left: 0; top: 0; filter: drop-shadow(0 40px 40px rgba(4,40,90,.35)); }
+.drop { position: absolute; left: 0; top: 0; width: 46px; height: 62px; }
+</style></head>
+<body><div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs id="defs"></defs></svg>
+<img id="logo" class="a" src="../../assets/img/neon-mg-01/coway-logo-white.png">
+<div id="fine" class="a">*Serendah RM20 sebulan. Tertakluk terma &amp; syarat.</div>
+</div>
+<script src="timing.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="../lib/mg.js"></script>
+<script>
+window.READY = Promise.all([
+  document.fonts.load('800 100px Pop'), document.fonts.load('700 60px Pop'), document.fonts.load('600 40px Pop'), document.fonts.load('500 24px Pop'),
+  ...[...document.images].map(i => i.decode().catch(() => {})),
+]).then(async () => {
+const Q = MG.cue, inv = MG.inv, hump = MG.hump;
+const ST = document.getElementById('stage'), DEFS = document.getElementById('defs');
+const IMG = '../../assets/img/neon-mg-01/';
+const WARNA = ['peach-pink', 'mint-green', 'ciel-blue', 'pebble-gray', 'porcelain-white'];
+const cv = document.createElement('canvas').getContext('2d');
+const W = (font, s) => { cv.font = font; return cv.measureText(s).width; };
+
+/* kabur gerak mendatar/menegak: satu penapis SVG setiap elemen */
+let fid = 0;
+function mk(html, cls = '') {
+  const d = document.createElement('div'); d.className = 'a ' + cls; d.innerHTML = html; ST.insertBefore(d, document.getElementById('fine'));
+  const id = 'mb' + (fid++);
+  DEFS.insertAdjacentHTML('beforeend', `<filter id="${id}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0 0"/></filter>`);
+  d._blur = DEFS.lastElementChild.firstElementChild; d._fid = id; return d;
+}
+/* letak elemen dengan titik tengahnya pada (x, y) */
+function put(d, { x = 540, y = 960, s = 1, o = 1, bx = 0, by = 0, r = 0 } = {}) {
+  d.style.opacity = o; d.style.visibility = o < .002 || s < .002 ? 'hidden' : 'visible';
+  d.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s}) rotate(${r}deg)`;
+  if (bx > .3 || by > .3) { d._blur.setAttribute('stdDeviation', `${bx.toFixed(1)} ${by.toFixed(1)}`); d.style.filter = `url(#${d._fid})`; }
+  else d.style.filter = '';
+}
+const txt = (s, size, w = 800, extra = '') => mk(`<div style="font:${w} ${size}px/1 Pop;letter-spacing:-.01em;${extra}">${s}</div>`);
+/* teks ditaip: perkataan muncul satu demi satu, sedikit naik dan kabur menegak semasa masuk */
+function typer(str, size, w = 700) {
+  const d = mk(`<div style="font:${w} ${size}px/1.15 Pop"></div>`);
+  const words = str.split(' ').map(s => { const sp = document.createElement('span'); sp.textContent = s + ' ';
+    sp.style.display = 'inline-block'; sp.style.whiteSpace = 'pre'; d.firstChild.appendChild(sp); return sp; });
+  d.words = words; return d;
+}
+function typeAt(d, t, t0, step = .12) {
+  d.words.forEach((sp, i) => { const a = E.outQt(inv(t0 + i * step, t0 + i * step + .22, t));
+    sp.style.opacity = a; sp.style.transform = `translateY(${(1 - a) * 26}px)`; sp.style.filter = a < .98 ? `blur(${(1 - a) * 8}px)` : ''; });
+}
+/* hentak masuk: datang dari skala besar + kabur menegak, mendarat dengan sedikit overshoot */
+function slam(d, t, t0, x, y, { from = 1.9, o = 1 } = {}) {
+  if (t < t0) return put(d, { o: 0 });
+  const u = inv(t0, t0 + .2, t), s = mix(from, 1, E.outQt(u)) * (1 + .05 * hump(inv(t0 + .16, t0 + .36, t)));
+  put(d, { x, y, s, o: o * E.out(inv(t0, t0 + .08, t)), by: 22 * (1 - u) });
+}
+/* keluar kabur mendatar ke kiri (macam rujukan "IMMUNITY" -> "MUNITY") */
+const exitX = (t, t0, d = .26) => E.in(inv(t0, t0 + d, t));
+
+/* ---------- titis air terapung (ganti gummy rujukan) ---------- */
+const DROP = '<svg class="drop" viewBox="0 0 46 62"><defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8F9FF"/><stop offset="1" stop-color="#7FD3F5"/></linearGradient></defs>' +
+  '<path d="M23 2 C14 18 4 30 4 41 A19 19 0 0 0 42 41 C42 30 32 18 23 2 Z" fill="url(#dg)"/><ellipse cx="15" cy="40" rx="5" ry="9" fill="#fff" opacity=".8"/></svg>';
+const drops = [[0, 760, 300, 1.0, '@01-0.2', '@02-0.2'], [1, 930, 520, .7, '@01%30', '@02-0.2'],
+  [2, 200, 700, .8, '@02%40', '@03-0.2'], [3, 880, 840, .6, '@02%70', '@03-0.2'],
+  [4, 860, 640, .9, '@03%45', '@04-0.2'], [5, 170, 1060, .7, '@03%70', '@04-0.2'],
+  [6, 900, 1020, .8, '@04%40', '@05-0.2'], [7, 140, 560, .6, '@04%60', '@05-0.2'],
+  [8, 960, 420, .8, '@05%30', 99], [9, 120, 330, .6, '@05%50', 99]]
+  .map(([i, x, y, s, a, b]) => ({ d: mk(DROP), x, y, s, a: MG.at(a), b: typeof b === 'number' ? b : MG.at(b), ph: i * 1.7 }));
+function drawDrops(t) {
+  drops.forEach(k => {
+    const a = E.pop(inv(k.a, k.a + .35, t)), o = 1 - inv(k.b, k.b + .2, t);
+    put(k.d, { x: k.x + 10 * Math.sin(t * 1.3 + k.ph), y: k.y - 40 * (t - k.a) * (t > k.a) + 8 * Math.cos(t * 1.7 + k.ph),
+      s: k.s * a, o: t < k.a ? 0 : o, r: 18 * Math.sin(t * .9 + k.ph) });
+  });
+}
+
+/* ================= Babak 1: unit masuk dari kanan + "3" gergasi + SUHU ================= */
+const hero = mk(`<img class="unit" src="${IMG}neon-ciel-blue.png" style="position:relative;width:520px">`);
+const three = txt('3', 420, 800, 'letter-spacing:-.04em');
+const suhu = txt('SUHU', 118, 800);
+const nama = txt('Coway NeoN', 58, 600);
+function draw1(t) {
+  const i0 = Q('in'), o1 = Q('out1');
+  const come = E.outQt(inv(i0, i0 + .55, t)), go = exitX(t, o1);
+  put(hero, { x: mix(1500, 810, come) - 900 * go, y: 930, s: 1, o: 1 - go, bx: 40 * (1 - come) * (t < i0 + .55) + 60 * go });
+  const b = Q('big');
+  if (t < b) put(three, { o: 0 }); else {
+    const u = E.pop(inv(b, b + .4, t));
+    put(three, { x: 250 - 900 * go, y: 820, s: u, o: 1 - go, bx: 60 * go });
+  }
+  const sb = Q('sub'), u2 = E.outQt(inv(sb, sb + .35, t));
+  put(suhu, { x: 250 - 900 * go, y: 1090 + 40 * (1 - u2), o: u2 * (1 - go), bx: 60 * go, by: 14 * (1 - u2) });
+  put(nama, { x: 250 - 900 * go, y: 1190 + 40 * (1 - E.outQt(inv(sb + .12, sb + .47, t))), o: E.outQt(inv(sb + .12, sb + .47, t)) * (1 - go), bx: 60 * go });
+}
+
+/* ========== Babak 2/4/5: ditaip -> kata kunci hentak -> sub (pola rujukan "Vitamins C, D & Zinc" -> IMMUNITY -> support) ========== */
+function beat(line, big, sub, bigSize = 190) {
+  return { line: typer(line, 64, 700), big: txt(big, bigSize, 800, 'text-align:center;line-height:.95'), sub: txt(sub, 58, 700) };
+}
+const B2 = beat('Panas, sejuk, suhu bilik', 'SATU<br>TEKAN', 'JE.', 200);
+const B3 = beat('5 pilihan warna', 'NGAM', 'DENGAN DAPUR AWAK', 260);
+const B4 = beat('Hantar & pasang', 'PERCUMA', 'SEPANTAS 3 HARI BEKERJA', 200);
+/* jalur 5 warna kecil untuk babak warna */
+const sw = WARNA.map(w => mk(`<img src="${IMG}neon-${w}.png" style="width:150px;filter:drop-shadow(0 16px 18px rgba(4,40,90,.35))">`));
+function drawBeat(B, t, tType, tSlam, tSub, tOut, y = 900, gap = 150) {
+  const go = exitX(t, tOut), gx = -1000 * go;
+  if (t < tType - .05 || t > tOut + .3) { put(B.line, { o: 0 }); put(B.big, { o: 0 }); put(B.sub, { o: 0 }); return; }
+  typeAt(B.line, t, tType, .14);
+  put(B.line, { x: 540 + gx, y: y - gap, bx: 70 * go });
+  slam(B.big, t, tSlam, 540 + gx, y, { o: 1 - go });
+  if (t > tOut) put(B.big, { x: 540 + gx, y, o: 1 - go, bx: 70 * go });
+  const u = E.outQt(inv(tSub, tSub + .3, t));
+  put(B.sub, { x: 540 + gx, y: y + gap + 30 * (1 - u), o: u * (1 - go), bx: 70 * go, by: 10 * (1 - u) });
+}
+
+/* ================= "+" seorang diri ================= */
+const plus = txt('+', 300, 700);
+function drawPlus(t) {
+  const a = Q('plus');
+  if (t < a || t > a + .7) return put(plus, { o: 0 });
+  const u = E.pop(inv(a, a + .25, t)), go = E.in(inv(a + .45, a + .65, t));
+  put(plus, { x: 540, y: 900, s: u * (1 - .6 * go), o: 1 - go, r: 90 * (1 - u) + 45 * go });
+}
+
+/* ================= Babak akhir: barisan 5 warna + harga + butang ================= */
+const ser = txt('Serendah', 64, 600);
+const rm = mk(`<div style="font:800 300px/1 Pop;letter-spacing:-.03em">RM20<sup style="font-size:110px;vertical-align:top;position:relative;top:30px">*</sup></div>`);
+const bln = txt('SEBULAN', 66, 700, 'letter-spacing:.12em');
+const lineup = WARNA.map(w => mk(`<img src="${IMG}neon-${w}.png" style="width:185px;filter:drop-shadow(0 22px 22px rgba(4,40,90,.4))">`));
+const siap = txt('dan siap.', 60, 700);
+const btn = mk(`<div style="display:flex;align-items:center;gap:22px;background:#25D366;border-radius:70px;padding:26px 60px;box-shadow:0 10px 0 #128C4A">
+  <svg width="64" height="64" viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.3-.3-.4-.7-.6z"/></svg>
+  <span style="font:800 66px/1 Pop;color:#fff">WhatsApp saya</span></div>`);
+function drawEnd(t) {
+  const l = Q('line'), pr = Q('price'), b = Q('btn');
+  if (t < l - .05) { [ser, rm, bln, siap, btn, ...lineup].forEach(d => put(d, { o: 0 })); return; }
+  lineup.forEach((d, i) => { const t0 = l + i * .06, u = E.pop(inv(t0, t0 + .45, t));
+    put(d, { x: 140 + i * 200, y: mix(1700, 1170, u) + 6 * Math.sin(t * 2 + i), o: E.out(inv(t0, t0 + .15, t)), by: 20 * (1 - u) * (t < t0 + .3) }); });
+  put(siap, { x: 540, y: 1360, o: E.outQt(inv(l + .4, l + .7, t)) });
+  const u = E.outQt(inv(pr - .2, pr + .1, t));
+  put(ser, { x: 540, y: 380 + 30 * (1 - u), o: u });
+  slam(rm, t, pr, 540, 600, { from: 2.2 });
+  const v = E.outQt(inv(pr + .25, pr + .55, t));
+  put(bln, { x: 540, y: 810 + 30 * (1 - v), o: v });
+  if (t < b) put(btn, { o: 0 }); else { const [s, k] = MG.squash(t, b, { amt: .18 });
+    put(btn, { x: 540, y: 1520 + (t > b + .6 ? 6 * Math.sin((t - b) * 4) : 0), s: s * (1 + .03 * Math.sin((t - b) * 5) * (t > b + .6)) }); }
+}
+
+await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+MG.run(t => {
+  drawDrops(t);
+  draw1(t);
+  drawBeat(B2, t, Q('type1'), Q('slam1'), Q('slam1') + .35, Q('out2'), 900, 250);
+  drawPlus(t);
+  drawBeat(B3, t, Q('type2'), Q('slam2'), Q('slam2') + .3, Q('out3'), 820);
+  sw.forEach((d, i) => { const t0 = Q('slam2') + .35 + i * .07, u = E.pop(inv(t0, t0 + .35, t)), go = exitX(t, Q('out3'));
+    put(d, { x: 180 + i * 180 - 1000 * go, y: 1260, s: u, o: (t > t0) * (1 - go), bx: 70 * go }); });
+  drawBeat(B4, t, Q('type3'), Q('slam3'), Q('sub3'), Q('out4'));
+  drawEnd(t);
+  // logo kekal; penafian kecil sentiasa ada (macam rujukan)
+  document.getElementById('fine').style.opacity = E.out(inv(-.2, .3, t));
+}, { caption: false });
+});
+</script>
+</body></html>

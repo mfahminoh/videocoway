@@ -1,0 +1,162 @@
+{
+ "slug": "pilih-warna-ring-carousel",
+ "player": "mg",
+ "mg": "custom-ring-carousel",
+ "voice": "Orus",
+ "style": "Say in Malaysian Malay, as a friendly and confident young man on TikTok, relaxed and fairly quick, smiling",
+ "bpm": 120,
+ "cues": {
+  "label": "@02-0.2",
+  "ring": "@02",
+  "word": "@02%30",
+  "spin": "@08-0.2",
+  "blur": "@09-0.2",
+  "price": "@09%12",
+  "btn": "@10-0.1"
+ },
+ "sfx": [
+  [
+   "shimmer",
+   "@01-0.1",
+   0.12
+  ],
+  [
+   "pop",
+   "@01+0.45",
+   0.18,
+   700
+  ],
+  [
+   "pop",
+   "@01+1.0",
+   0.18,
+   800
+  ],
+  [
+   "whoosh",
+   "label",
+   0.2
+  ],
+  [
+   "whoosh",
+   "ring",
+   0.25
+  ],
+  [
+   "impact",
+   "word",
+   0.35
+  ],
+  [
+   "whoosh",
+   "@03-0.25",
+   0.22
+  ],
+  [
+   "whoosh",
+   "@04-0.25",
+   0.22
+  ],
+  [
+   "whoosh",
+   "@05-0.25",
+   0.22
+  ],
+  [
+   "whoosh",
+   "@06-0.25",
+   0.22
+  ],
+  [
+   "whoosh",
+   "@07-0.25",
+   0.22
+  ],
+  [
+   "tick",
+   "@03",
+   0.15
+  ],
+  [
+   "tick",
+   "@04",
+   0.15
+  ],
+  [
+   "tick",
+   "@05",
+   0.15
+  ],
+  [
+   "tick",
+   "@06",
+   0.15
+  ],
+  [
+   "tick",
+   "@07",
+   0.15
+  ],
+  [
+   "whoosh",
+   "spin",
+   0.3
+  ],
+  [
+   "pop",
+   "@08%45",
+   0.25,
+   800
+  ],
+  [
+   "pop",
+   "@08%45+0.3",
+   0.25,
+   950
+  ],
+  [
+   "pop",
+   "@08%45+0.6",
+   0.25,
+   1100
+  ],
+  [
+   "whoosh",
+   "blur",
+   0.2
+  ],
+  [
+   "impact",
+   "price+0.1",
+   0.4
+  ],
+  [
+   "chaching",
+   "price+0.15",
+   0.08
+  ],
+  [
+   "pop",
+   "@09%45",
+   0.22,
+   900
+  ],
+  [
+   "pop",
+   "@09%70",
+   0.22,
+   1000
+  ],
+  [
+   "pop",
+   "btn",
+   0.32,
+   800
+  ],
+  [
+   "shimmer",
+   "btn+0.1",
+   0.1
+  ]
+ ]
+}
