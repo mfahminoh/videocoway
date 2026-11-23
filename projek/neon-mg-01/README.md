@@ -11,9 +11,9 @@ Setiap rujukan dibina semula sebagai satu gaya `mg` tulisan tangan: struktur, te
 | Skrip (NE14–NE16) | ✅ | `skrip.md`, `videos/NE1{4,5,6}/lines.json` | draf dilulus user dengan pindaan 24 Nov |
 | Gambar produk | ✅ | `assets/img/neon-mg-01/neon-<warna>.png` | cutout rasmi, warna ditukar (`warna.py`) |
 | Gambar gaya hidup | ✅ | `assets/img/neon-mg-01/c_lifestyle.png` | Codex CLI, prompt `prompt-c_lifestyle.txt` |
-| Video NE14 hero gradient | ⏳ review | `out/neon-mg-01/NE14_satu-tekan-siap-hero-gradient.mp4` | VO Orus |
-| Video NE15 kinetic green | ⏳ review | `out/neon-mg-01/NE15_penat-jerang-air-kinetic-green.mp4` | VO Aoede |
-| Video NE16 ring carousel | ⏳ review | `out/neon-mg-01/NE16_pilih-warna-ring-carousel.mp4` | VO Orus |
+| Video NE14 hero gradient | ✅ lulus 24 Nov | `out/neon-mg-01/NE14_satu-tekan-siap-hero-gradient.mp4` | VO Orus |
+| Video NE15 kinetic green | ✅ lulus 24 Nov | `out/neon-mg-01/NE15_penat-jerang-air-kinetic-green.mp4` | VO Aoede |
+| Video NE16 ring carousel | ✅ lulus 24 Nov | `out/neon-mg-01/NE16_pilih-warna-ring-carousel.mp4` | VO Orus |
 | Threads / iklan pakej | — | | |
 
 ## Keputusan
@@ -24,7 +24,7 @@ Setiap rujukan dibina semula sebagai satu gaya `mg` tulisan tangan: struktur, te
 
 ## Terbuka
 - [ ] Sebutan VO belum disemak dengan transkripsi (Gemini audio 403 pada 24 Nov). Dengar "Neon", "Nanotrap", "HEART", nama warna.
-- [ ] Review 3 video oleh user.
+- [x] Review 3 video oleh user (lulus 24 Nov 2026).
 - [ ] Pebble Gray: cutout ditukar warna secara algoritma dari unit cerah; semak dengan gambar rasmi.
 
 Review: https://claude.ai/artifact/442ZcBsJXTVzbzQ77B9FhX (peribadi)
