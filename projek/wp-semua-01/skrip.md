@@ -43,9 +43,9 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Suhu dan isipadu, ikut awak. | IKUT AWAK | Villaem 3 berpusing; dua garis callout masuk. |
-| 02 | Villaem 3 bagi empat puluh lapan tetapan dalam satu panel. | 48 TETAPAN | Panel kawalan dipecah; nombor tetapan berputar. |
+| 02 | Villaem 3 ada empat puluh lapan tetapan. | 48 TETAPAN | Panel kawalan dipecah; nombor tetapan berputar. |
 | 03 | Nak panas, sejuk, atau suhu bilik, pilih je. | PANAS · SEJUK · BILIK | Tiga callout suhu muncul satu demi satu. |
-| 04 | Jumlah tangki sebelas perpuluhan empat liter untuk kegunaan rumah. | 11.4 L | Bahagian dalaman bercantum; isipadu besar ditekan. |
+| 04 | Jumlah tangki sebelas perpuluhan empat liter. | 11.4 L | Bahagian dalaman bercantum; isipadu besar ditekan. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Produk penuh dan promo RM20 muncul. |
 
 ### V313 · Struktur B · Rumah ramai orang, air cepat habis
@@ -54,7 +54,7 @@
 | 01 | Rumah ramai orang, air cepat habis? | AIR CEPAT HABIS? | Soalan masuk perkataan demi perkataan. |
 | 02 | Cuba tengok Villaem 3, tangkinya sebelas perpuluhan empat liter. | VILLAEM 3 · 11.4 L | Nama ×5; produk jatuh ke tengah. |
 | 03 | Panas dua perpuluhan tujuh, sejuk dua perpuluhan enam, bilik enam perpuluhan satu liter. | 2.7 L · 2.6 L · 6.1 L | Tiga bulatan isipadu bercahaya. |
-| 04 | Tekan panel, pilih suhu dan jumlah yang nak. | PANEL SENTUH · 48 TETAPAN | Produk terapung dengan percikan kecil. |
+| 04 | Tekan panel, pilih suhu dan berapa banyak air. | PANEL SENTUH · 48 TETAPAN | Produk terapung dengan percikan kecil. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Logo, promo RM20, dan butang WhatsApp tutup video. |
 
 ## Dazzie
@@ -62,17 +62,17 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Kecik je, tapi air panas terus keluar. | KECIK JE · PANAS TERUS | Dazzie di tengah; cincin kecil berputar. |
-| 02 | Coway Dazzie guna penapis Nanotrap dan badan sangat kecil. | NANOTRAP · SANGAT KECIK | Cip Nanotrap masuk; kamera rapat pada produk. |
+| 02 | Dazzie guna penapis Nanotrap. Badan dia kecik. | NANOTRAP · KECIK | Cip Nanotrap masuk; kamera rapat pada produk. |
 | 03 | Ada lima warna: Peach Pink, Mint Green, Ciel Blue. | 5 WARNA | Tiga unit warna berputar bersama nama. |
 | 04 | Pebble Gray dan Porcelain White pun ada. | PEBBLE GRAY · PORCELAIN WHITE | Dua unit terakhir masuk; latar ikut warna. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Lima Dazzie berbaris; promo RM20 dan CTA muncul. |
 
-### DZ02 · Struktur A · Air panas segera
+### DZ02 · Struktur A · Kenapa nak tunggu cerek
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
-| 01 | Air panas segera. Tak payah tunggu cerek. | AIR PANAS SEGERA | Gradien hangat; Dazzie masuk dari tepi. |
+| 01 | Kenapa nak tunggu cerek? | TUNGGU CEREK? | Gradien hangat; Dazzie masuk dari tepi. |
 | 02 | Tekan je, air panas terus masuk dalam cawan. | TEKAN JE | Cawan muncul; aliran air panas bergerak. |
-| 03 | Dazzie kecik, jadi tak makan banyak ruang dapur. | KECIK · JIMAT RUANG | Kata KECIK hentak; produk bergerak ke sudut dapur. |
+| 03 | Dazzie kecik, tak makan banyak ruang dapur. | KECIK · JIMAT RUANG | Kata KECIK hentak; produk bergerak ke sudut dapur. |
 | 04 | Pilih daripada lima warna yang ngam dengan rumah. | 5 WARNA | Lima unit ditaip dan muncul satu demi satu. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Produk dan promo RM20 tutup pada gradien bersih. |
 
@@ -81,7 +81,7 @@
 |---|---|---|---|
 | 01 | Dulu: tunggu cerek. Sekarang: tekan je. | DULU · SEKARANG | Skrin dibelah; cerek ditolak keluar. |
 | 02 | Air panas Dazzie keluar terus bila awak tekan. | PANAS TERUS | Dazzie menolak masuk; air mengalir ke cawan. |
-| 03 | Tak perlu letak mesin besar, sebab badan dia sangat kecil. | SANGAT KECIK | Lencana kecil muncul; produk kekal langsing. |
+| 03 | Badan dia kecik, tak makan banyak ruang. | KECIK · JIMAT RUANG | Lencana kecil muncul; produk kekal langsing. |
 | 04 | Lima warna ada, pilih yang paling ngam dengan dapur. | 5 WARNA · PILIH JE | Lencana warna berputar di sekeliling Dazzie. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20 dan butang WhatsApp muncul. |
 
@@ -119,7 +119,7 @@
 |---|---|---|---|
 | 01 | Nak pasang penapis air, kena keluar berapa? | BERAPA NAK PASANG? | Tanda soal besar; angka RM berpusing di tengah. |
 | 02 | Bulan ni, dua puluh ringgit je dah boleh pasang. | RM20 JE | Angka berpusing turun dan berhenti di RM20. |
-| 03 | Cinnamon bagi air RO suhu bilik, tekan ikut isipadu. | RO · SUHU BILIK | Cinnamon terapung; butang panel menyala. |
+| 03 | Cinnamon guna penapis RO. Air suhu bilik keluar ikut isipadu. | RO · SUHU BILIK | Cinnamon terapung; butang panel menyala. |
 | 04 | Dua ratus lima puluh, lima ratus, atau seribu mililiter. | 250 / 500 / 1000 ML | Tiga angka isipadu masuk satu demi satu. |
 | 05 | Promo bulan ni je. WhatsApp saya. | PROMO BULAN NI · WHATSAPP SAYA | Lencana promo RM20 dan butang CTA tutup. |
 
@@ -136,7 +136,7 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Air paip rumah sewa, berani minum? | RUMAH SEWA? | Soalan masuk perkataan demi perkataan. |
-| 02 | Kalau nak pilihan mudah, tengok Cinnamon dengan penapis RO. | CUBA TENGOK CINNAMON · RO | Nama ×5; produk jatuh ke tengah. |
+| 02 | Cinnamon guna penapis RO. | CUBA TENGOK CINNAMON · RO | Nama ×5; produk jatuh ke tengah. |
 | 03 | Air suhu bilik keluar ikut jumlah yang awak pilih. | SUHU BILIK | Tiga bulatan isipadu muncul dan bergerak. |
 | 04 | Dua ratus lima puluh hingga seribu mililiter, tekan je. | 250–1000 ML | Produk terapung; percikan air kecil. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Logo, promo RM20, dan CTA tutup video. |
@@ -155,9 +155,9 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Tiga sebab Neo Plus ngam untuk rumah ada budak. | 3 SEBAB | Kad nombor satu masuk dengan ikon rumah. |
-| 02 | Satu, child lock bantu elak tekan sesuka hati. | 1 · CHILD LOCK | Kad satu bertukar kepada ikon kunci. |
+| 02 | Satu, ada child lock. | 1 · CHILD LOCK | Kad satu bertukar kepada ikon kunci. |
 | 03 | Dua, panas, sejuk, suhu bilik boleh pilih ikut masa. | 2 · 3 SUHU | Kad dua bertukar; tiga cip suhu masuk. |
-| 04 | Tiga, Eco Mode bila mesin tak digunakan. | 3 · ECO MODE | Kad tiga masuk; ikon mod berdenyut. |
+| 04 | Tiga, ada Eco Mode bila mesin tak guna. | 3 · ECO MODE | Kad tiga masuk; ikon mod berdenyut. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Neo Plus dan promo RM20 muncul bersama CTA. |
 
 ### NP03 · Struktur I · RM20 dah boleh pasang
@@ -166,7 +166,7 @@
 | 01 | Dua puluh ringgit dah boleh pasang Neo Plus. | RM20 DAH BOLEH PASANG | RM20 berpusing besar; Neo Plus masuk. |
 | 02 | Neo Plus ada penapis RO dan tiga pilihan suhu. | RO · 3 SUHU | Produk terapung; tiga cip suhu berputar. |
 | 03 | Ada child lock, dan Eco Mode bila rumah tengah senyap. | CHILD LOCK · ECO MODE | Dua ciri muncul seperti lencana. |
-| 04 | Servis HEART datang ke rumah ikut jadual servis. | SERVIS HEART | Garis servis bergerak dari produk ke rumah. |
+| 04 | Servis HEART datang ke rumah ikut jadual. | SERVIS HEART | Garis servis bergerak dari produk ke rumah. |
 | 05 | Promo bulan ni je. WhatsApp saya. | PROMO BULAN NI · WHATSAPP SAYA | Promo RM20 dan butang WhatsApp tutup video. |
 
 ## Glaze
@@ -174,25 +174,25 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Kaca berkilat. Dapur terus lain. | KACA BERKILAT | Close-up permukaan Glaze dalam cahaya lembut. |
-| 02 | Coway Glaze nampak macam perabot, bukan mesin biasa. | MACAM PERABOT | Refleksi kaca bergerak; produk perlahan-lahan didedah. |
+| 02 | Glaze kaca berkilat, nampak macam perabot. | MACAM PERABOT | Refleksi kaca bergerak; produk perlahan-lahan didedah. |
 | 03 | Dalam satu badan, ada panas, sejuk, dan suhu bilik. | PANAS · SEJUK · BILIK | Tiga kata pendek muncul di sisi produk. |
-| 04 | Guna penapis RO, dengan rupa kaca yang bersih. | RO · RUPA KACA | Cip RO dan garis badan bercahaya. |
+| 04 | Guna penapis RO, dengan kaca berkilat. | PENAPIS RO | Cip RO dan garis badan bercahaya. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Glaze penuh muncul; promo RM20 dan CTA tutup. |
 
 ### GZ02 · Struktur A · Penapis air macam perabot
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Penapis air, tapi macam perabot. | MACAM PERABOT | Gradien neutral; Glaze masuk dari tepi. |
-| 02 | Glaze ada rupa kaca berkilat yang nampak kemas. | KACA BERKILAT | Perkataan KACA BERKILAT ditaip dan hentak. |
+| 02 | Glaze kaca berkilat, nampak kemas atas dapur. | KACA BERKILAT | Perkataan KACA BERKILAT ditaip dan hentak. |
 | 03 | Tekan untuk air panas, sejuk, atau suhu bilik. | 3 SUHU | Tiga cip suhu menaik sekeliling unit. |
-| 04 | Penapis RO ada dalam badan mesin yang kemas. | PENAPIS RO | RO muncul dengan garis callout dan produk berputar. |
+| 04 | Dalam Glaze, ada penapis RO. | PENAPIS RO | RO muncul dengan garis callout dan produk berputar. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Produk, promo RM20, dan logo muncul serentak. |
 
-### GZ03 · Struktur G · Tiga sebab ngam untuk dapur moden
+### GZ03 · Struktur G · Tiga sebab nampak kemas dalam dapur
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
-| 01 | Tiga sebab Glaze ngam untuk dapur moden. | 3 SEBAB | Kad nombor satu masuk atas latar bersih. |
-| 02 | Satu, rupa kaca berkilat nampak kemas. | 1 · KACA BERKILAT | Kad satu bertukar dengan ikon kilau. |
+| 01 | Tiga sebab Glaze nampak kemas dalam dapur. | 3 SEBAB | Kad nombor satu masuk atas latar bersih. |
+| 02 | Satu, kaca berkilat. | 1 · KACA BERKILAT | Kad satu bertukar dengan ikon kilau. |
 | 03 | Dua, air panas, sejuk, suhu bilik ada sekali. | 2 · 3 SUHU | Kad dua bertukar; tiga cip suhu menyala. |
 | 04 | Tiga, penapis RO dalam satu badan yang kemas. | 3 · PENAPIS RO | Kad tiga masuk; Glaze terapung dengan cahaya. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20 dan butang CTA muncul pada penutup. |
@@ -204,7 +204,7 @@
 | 01 | Air panas tiga perpuluhan empat liter sekali isi. | PANAS 3.4 L | Ombak berpusing; garis label masuk. |
 | 02 | Ombak juga ada air sejuk dua perpuluhan tiga liter. | SEJUK 2.3 L | Bahagian sejuk dipecah dan dilabel. |
 | 03 | Suhu bilik pula tujuh perpuluhan lapan liter. | BILIK 7.8 L | Tangki bilik muncul; isipadu ditaip besar. |
-| 04 | Penapis mineral pilihan ada, kalau awak nak tambah. | MINERAL · PILIHAN | Cip mineral masuk sebagai pilihan berasingan. |
+| 04 | Penapis mineral pun ada, kalau awak nak. | MINERAL · PILIHAN | Cip mineral masuk sebagai pilihan berasingan. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Semua bahagian bercantum; promo RM20 dan CTA tutup. |
 
 ### OM02 · Struktur B · Air panas selalu tak cukup
@@ -212,8 +212,8 @@
 |---|---|---|---|
 | 01 | Air panas selalu tak cukup? | AIR PANAS TAK CUKUP? | Soalan masuk perkataan demi perkataan. |
 | 02 | Cuba tengok Ombak, tangki panasnya tiga perpuluhan empat liter. | OMBAK · 3.4 L | Nama ×5; Ombak jatuh ke tengah. |
-| 03 | Air sejuk dua perpuluhan tiga, suhu bilik tujuh perpuluhan lapan liter. | 2.3 L · 7.8 L | Dua bulatan isipadu bercahaya. |
-| 04 | Nak bancuh kopi, isi botol, atau minum terus, tekan je. | TEKAN JE | Produk terapung dengan gelas dan cawan kopi. |
+| 03 | Air sejuk dua perpuluhan tiga liter. Suhu bilik tujuh perpuluhan lapan liter. | 2.3 L · 7.8 L | Dua bulatan isipadu bercahaya. |
+| 04 | Nak bancuh kopi, isi botol, atau minum terus? Tekan je. | TEKAN JE | Produk terapung dengan gelas dan cawan kopi. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20, logo, dan butang CTA tutup video. |
 
 ### OM03 · Struktur G · Tiga sebab ngam untuk geng kopi
@@ -222,7 +222,7 @@
 | 01 | Tiga sebab Ombak ngam untuk geng kopi. | 3 SEBAB | Kad nombor satu masuk dengan ikon kopi. |
 | 02 | Satu, air panas tiga perpuluhan empat liter sekali isi. | 1 · PANAS 3.4 L | Kad satu bertukar kepada cawan kopi. |
 | 03 | Dua, ada air sejuk dan suhu bilik bila nak tukar. | 2 · SEJUK · BILIK | Kad dua bertukar; dua cip suhu muncul. |
-| 04 | Tiga, penapis mineral pilihan kalau nak rasa lain. | 3 · MINERAL PILIHAN | Kad tiga masuk; cip mineral bergerak perlahan. |
+| 04 | Tiga, penapis mineral pilihan kalau awak nak. | 3 · MINERAL PILIHAN | Kad tiga masuk; cip mineral bergerak perlahan. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Ombak penuh, promo RM20, dan CTA tutup. |
 
 ## Core Slim
@@ -239,9 +239,9 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Berdiri, tapi langsing. | BERDIRI · LANGSING | Close-up menegak pada Core Slim. |
-| 02 | Core Slim bagi tiga suhu dalam badan yang tak nampak berat. | 3 SUHU | Kamera naik dari bawah; tiga cip suhu masuk. |
+| 02 | Core Slim bagi tiga suhu dalam badan yang langsing. | 3 SUHU | Kamera naik dari bawah; tiga cip suhu masuk. |
 | 03 | Panas tiga liter, sejuk tiga perpuluhan lima liter. | 3.0 L · 3.5 L | Dua isipadu muncul dalam cahaya lembut. |
-| 04 | Air suhu bilik lima perpuluhan lima liter, dengan dua warna. | 5.5 L · 2 WARNA | Unit kedua didedah; nama warna ditaip. |
+| 04 | Air suhu bilik lima perpuluhan lima liter. Ada dua warna. | 5.5 L · 2 WARNA | Unit kedua didedah; nama warna ditaip. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Core Slim penuh dan CTA penutup; lencana promo RM20. |
 
 ### CS03 · Struktur A · Ruang sempit, yang berdiri pun boleh
@@ -250,7 +250,7 @@
 | 01 | Ruang sempit? Yang berdiri pun boleh. | RUANG SEMPIT? | Gradien cerah; Core Slim masuk dari tepi. |
 | 02 | Core Slim bentuknya langsing, tapi tetap ada tiga suhu. | LANGSING · 3 SUHU | Kata LANGSING hentak; tiga cip suhu ditaip. |
 | 03 | Air panas, sejuk, dan suhu bilik ada kapasiti masing-masing. | PANAS · SEJUK · BILIK | Tiga garis kapasiti bergerak ke produk. |
-| 04 | Nanotrap dan dua pilihan warna ada dalam badan mesin. | NANOTRAP · 2 WARNA | Cip Nanotrap dan dua unit warna muncul. |
+| 04 | Guna penapis Nanotrap, dengan dua pilihan warna. | NANOTRAP · 2 WARNA | Cip Nanotrap dan dua unit warna muncul. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Produk penuh, promo RM20 dan CTA. |
 
 ## Core Plus
@@ -260,7 +260,7 @@
 | 01 | Dua puluh satu liter. Satu mesin. | 21 L · 1 MESIN | Core Plus berpusing; angka besar hentak. |
 | 02 | Tangki panas tiga perpuluhan enam, sejuk tujuh perpuluhan satu liter. | PANAS 3.6 L · SEJUK 7.1 L | Dua bahagian dalaman dipecah dan dilabel. |
 | 03 | Suhu bilik pula sepuluh perpuluhan empat liter. | BILIK 10.4 L | Tangki terbesar disorot dengan garis cahaya. |
-| 04 | Core Plus berdiri, jadi senang letak untuk kegunaan ramai. | BERDIRI · 21 L | Produk bercantum; ruang pejabat atau surau muncul ringkas. |
+| 04 | Core Plus berdiri, sesuai untuk tempat ramai orang ambil air. | BERDIRI · 21 L | Produk bercantum; ruang pejabat atau surau muncul ringkas. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20 dan butang CTA tutup video. |
 
 ### CP05 · Struktur I · Pejabat ramai orang
@@ -269,7 +269,7 @@
 | 01 | Pejabat ramai orang. Nak pasang, kena keluar berapa? | BERAPA NAK PASANG? | Core Plus terapung; angka RM berpusing. |
 | 02 | Core Plus ada tangki dua puluh satu liter dalam satu mesin. | TANGKI 21 L | Angka 21 L besar; produk berputar. |
 | 03 | Bulan ni, dua puluh ringgit je dah boleh pasang. | RM20 JE | Angka berpusing turun dan berhenti di RM20. |
-| 04 | Suhu bilik sepuluh perpuluhan empat liter, sesuai untuk isi banyak. | BILIK 10.4 L | Gelas dan botol diisi; produk kekal fokus. |
+| 04 | Suhu bilik sepuluh perpuluhan empat liter. Senang isi botol. | BILIK 10.4 L | Gelas dan botol diisi; produk kekal fokus. |
 | 05 | Promo bulan ni je. WhatsApp saya. | PROMO BULAN NI · WHATSAPP SAYA | Angka berhenti; promo RM20 dan CTA muncul. |
 
 ### CP06 · Struktur B · Surau, pejabat, air selalu habis
@@ -278,7 +278,7 @@
 | 01 | Surau, pejabat, air selalu habis? | AIR SELALU HABIS? | Soalan masuk berturut-turut di skrin. |
 | 02 | Cuba tengok Core Plus, tangki dua puluh satu liter. | CORE PLUS · 21 L | Nama ×5; produk jatuh ke tengah. |
 | 03 | Panas tiga perpuluhan enam, sejuk tujuh perpuluhan satu, bilik sepuluh perpuluhan empat liter. | 3.6 L · 7.1 L · 10.4 L | Tiga bulatan isipadu menyala. |
-| 04 | Satu mesin berdiri, untuk tempat yang ramai orang ambil air. | BERDIRI · 21 L | Produk terapung dengan gelas dan botol. |
+| 04 | Satu mesin berdiri, sesuai untuk surau atau pejabat. | BERDIRI · 21 L | Produk terapung dengan gelas dan botol. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Logo, promo RM20, dan butang CTA tutup. |
 
 ## Lucy Plus
@@ -319,3 +319,7 @@ Fine: *Tertakluk terma & syarat.
 - AI02: "Satu badan" → "Satu mesin".
 - AI03, LP01: gambar produk divariasikan dengan gambar Google Flow (Nano Banana Pro, rujukan gambar rasmi): `assets/img/wp-semua-01/*-flow-*.jpg`.
 - LP01: "dalam badan berdiri" → "1 KG ais ready setiap masa".
+
+## Haluskan ikut second opinion Codex (25 Nov 2026)
+
+28 baris VO dari `skrip-codex.md` dimasukkan (disetuju user): V312-02, V312-04, V313-04, DZ01-02, DZ02-01, DZ02-03, DZ03-03, CN01-03, CN03-02, NP02-02, NP02-04, NP03-04, GZ01-02, GZ01-04, GZ02-02, GZ02-04, GZ03-01, GZ03-02, OM01-04, OM02-03, OM02-04, OM03-04, CS02-02, CS02-04, CS03-04, CP04-04, CP05-04, CP06-04. Teks skrin yang ikut berubah: DZ01-02 "NANOTRAP · KECIK", DZ02-01 "TUNGGU CEREK?", DZ03-03 "KECIK · JIMAT RUANG", GZ01-04 "PENAPIS RO". Cadangan yang ditolak dan sebabnya ada dalam `skrip-codex.md`. Hook CN03-01 kekal asal sementara menunggu keputusan user.

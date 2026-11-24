@@ -7,7 +7,7 @@ Doc pelan & skrip (editable): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk 
 |---|---|---|---|
 | Brief | ✅ | `brief.md` | 12 model dari laman Coway (24 Nov), struktur A–I |
 | Rujukan Pinterest | ✅ 24 Nov | doc seksyen 6 | D1, E3, F1, G1, H1 (I1 belum diguna dalam batch 1) |
-| Skrip | ✅ lulus 24 Nov | `skrip.md` | user edit dalam doc; harga semua video = promo RM20 dah boleh pasang; lulus `semak_gaya.py` |
+| Skrip | ✅ lulus 24 Nov | `skrip.md` | user edit dalam doc; harga semua video = promo RM20 dah boleh pasang; lulus `semak_gaya.py`. 25 Nov: 28 baris VO dihaluskan ikut second opinion Codex (`skrip-codex.md`), dalam `skrip.md` dan doc; hook CN03 tunggu keputusan user |
 | Video batch 1 | ⏳ review 2 | `out/wp-semua-01/` | IC01–03, AI01–03, LP01–03 (9 video). Review 1 (24 Nov): IC02, IC03, LP02, LP03 lulus; IC01, AI01–03, LP01 dibaiki. Review: https://claude.ai/artifact/VV5MjAMSTsQhAjyPoFXzA1 |
 
 ## Perlu disahkan
