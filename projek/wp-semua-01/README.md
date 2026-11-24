@@ -8,7 +8,7 @@ Doc pelan & skrip (editable): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk 
 | Brief | ✅ | `brief.md` | 12 model dari laman Coway (24 Nov), struktur A–I |
 | Rujukan Pinterest | ✅ 24 Nov | doc seksyen 6 | D1, E3, F1, G1, H1 (I1 belum diguna dalam batch 1) |
 | Skrip | ✅ lulus 24 Nov | `skrip.md` | user edit dalam doc; harga semua video = promo RM20 dah boleh pasang; lulus `semak_gaya.py` |
-| Video batch 1 | ⏳ review | `out/wp-semua-01/` | IC01–03, AI01–03, LP01–03 (9 video, 18–21 s). Review: https://claude.ai/artifact/VV5MjAMSTsQhAjyPoFXzA1 |
+| Video batch 1 | ⏳ review 2 | `out/wp-semua-01/` | IC01–03, AI01–03, LP01–03 (9 video). Review 1 (24 Nov): IC02, IC03, LP02, LP03 lulus; IC01, AI01–03, LP01 dibaiki. Review: https://claude.ai/artifact/VV5MjAMSTsQhAjyPoFXzA1 |
 
 ## Perlu disahkan
 - Harga bulanan AIS, Core Slim, Lucy Plus (tak perlu untuk skrip sekarang, sebab semua video guna promo RM20).
@@ -21,3 +21,5 @@ Doc pelan & skrip (editable): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk 
 - Gambar dalam `assets/img/wp-semua-01/`: ICON ICE 4 warna dipotong dari gambar rasmi coway.com.my (s14-bg), Lucy Plus dipotong dari gambar rasmi (bahagian bawah terpotong pada sumber), AIS dari `assets/img/ais.png`.
 - Transkrip Gemini gagal (HTTP 403) pada 24 Nov. Sebutan "Coway", "ICON ICE" dan "Lucy Plus" perlu didengar semasa review.
 - LP03 dijana semula TTS sekali (take pertama 28 s, terlalu perlahan).
+- Review 1: AIS disebut "Ice" (teks TTS "Coway Ice"). VO IC01, AI01, AI02, LP01 dijana semula.
+- Gambar variasi AI03 & LP01 dijana di Google Flow (Nano Banana Pro, 9:16, rujukan `ais-gray.png` / `lucyplus-full.png`), disemak satu demi satu dengan gambar rasmi; disimpan hanya yang sama dengan produk sebenar: `ais-flow-panel-close.jpg`, `lucy-flow-dining.jpg`, `lucy-flow-dining2.jpg`, `lucy-flow-glass.jpg`, `lucy-flow-glass2.jpg`. Ditolak: AIS "ais jatuh ke gelas" (bentuk mesin lain) dan AIS dari sisi (muncung krom tersembul, AIS sebenar muncung rata).

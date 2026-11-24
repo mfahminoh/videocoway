@@ -1,8 +1,8 @@
 [
  {
   "id": "01",
-  "text": "Ais, sejuk, panas. Satu badan.",
-  "cap": "*Ais, sejuk, panas*. Satu badan."
+  "text": "Ais, sejuk, panas. Satu mesin.",
+  "cap": "*Ais, sejuk, panas*. Satu mesin."
  },
  {
   "id": "02",
@@ -11,7 +11,7 @@
  },
  {
   "id": "03",
-  "text": "Coway AIS gabungkan penapis RO, UV, dan pembuat ais.",
+  "text": "Coway Ice gabungkan penapis RO, UV, dan pembuat ais.",
   "cap": "Coway AIS gabungkan *RO*, *UV*, dan *pembuat ais*."
  },
  {

@@ -9,7 +9,7 @@
 | 02 | Coway ICON ICE ada 2 saiz ais. | AIS KECIL · AIS BESAR | Dua ketul ais jatuh ke dalam gelas. |
 | 03 | Ais kecil siap lebih kurang dua belas minit. | SIAP ±12 MINIT | Pemasa kinetik bergerak; ais terapung. |
 | 04 | Simpan ais sampai satu point satu kilogram, lebih kurang lima belas gelas. | 1.1 KG · ±15 GELAS | Timbangan visual dan kiraan gelas muncul. |
-| 05 | Dua puluh ringgit dah boleh pasang, siap sepantas tiga hari bekerja. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | ICON ICE muncul bersama butang WhatsApp; lencana promo RM20. |
+| 05 | Dua puluh ringgit dah boleh pasang, siap pasang dalam tiga hari bekerja. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | ICON ICE muncul bersama butang WhatsApp; lencana promo RM20. |
 
 ### IC02 · Struktur C · Empat warna, ais keluar sekali tekan
 | # | VO | Teks skrin | Visual |
@@ -90,17 +90,17 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Panas macam ni, nak ais kan? | NAK AIS KAN? | Gelas kosong dan cahaya panas bergetar. |
-| 02 | Coway AIS buat ais, air panas, sejuk, dan suhu bilik. | AIS · PANAS · SEJUK · BILIK | Empat kata besar muncul mengikut rentak. |
-| 03 | Ais kosong perpuluhan tujuh kilogram tersedia dalam satu badan. | AIS 0.7 KG | Ais terapung jatuh ke gelas; produk muncul. |
+| 02 | Coway AIS buat ais, air panas, sejuk, dan suhu bilik. (TTS: "Coway Ice") | AIS · PANAS · SEJUK · BILIK | Empat kata besar muncul mengikut rentak. |
+| 03 | Ais kosong perpuluhan tujuh kilogram, semua dalam satu. | AIS 0.7 KG · SEMUA DALAM SATU | Ais terapung jatuh ke gelas; produk muncul. |
 | 04 | Penapis RO, ada UV, dan dua warna pilihan. | RO · UV · 2 WARNA | Dua cip ciri dan dua unit warna berputar. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20 dan butang WhatsApp. |
 
 ### AI02 · Struktur H · Ais, sejuk, panas
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
-| 01 | Ais, sejuk, panas. Satu badan. | AIS · SEJUK · PANAS | Close-up perlahan permukaan produk dalam cahaya lembut. |
+| 01 | Ais, sejuk, panas. Satu mesin. | AIS · SEJUK · PANAS | Close-up perlahan permukaan produk dalam cahaya lembut. |
 | 02 | Suhu bilik pun ada, jadi tak payah tukar mesin. | SUHU BILIK | Kata suhu bilik muncul pada panel. |
-| 03 | Coway AIS gabungkan penapis RO, UV, dan pembuat ais. | RO · UV · PEMBUAT AIS | Close-up dalaman; tiga perkataan muncul. |
+| 03 | Coway AIS gabungkan penapis RO, UV, dan pembuat ais. (TTS: "Coway Ice") | RO · UV · PEMBUAT AIS | Close-up dalaman; tiga perkataan muncul. |
 | 04 | Pilih Pebble Gray atau Porcelain White untuk dapur. | 2 WARNA | Dua warna didedah; produk penuh bercantum. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20 dan butang WhatsApp tutup video. |
 
@@ -286,7 +286,7 @@
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Kenduri? Ais dah ada sendiri. | KENDURI · AIS ADA | Gelas kenduri kosong; ais jatuh masuk. |
-| 02 | Coway Lucy Plus buat ais satu kilogram dalam badan berdiri. | AIS 1.0 KG · BERDIRI | Lucy Plus muncul; ais terapung mengelilingi produk. |
+| 02 | Coway Lucy Plus, satu kilogram ais ready setiap masa. | 1 KG AIS · READY SETIAP MASA | Lucy Plus muncul; ais terapung mengelilingi produk. |
 | 03 | Air panas, sejuk, dan suhu bilik pun ada sekali. | PANAS · SEJUK · BILIK | Tiga kata besar muncul mengikut rentak. |
 | 04 | Penapis RO pun ada, ngam untuk rumah ramai orang. | RO · RUMAH RAMAI | Cip RO masuk; beberapa gelas muncul. |
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20 dan CTA tutup video. |
@@ -310,3 +310,12 @@
 | 05 | Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya. | RM20 DAH BOLEH PASANG · WHATSAPP SAYA | Promo RM20, logo dan CTA penutup. |
 
 Fine: *Tertakluk terma & syarat.
+
+## Ubah selepas review batch 1 (24 Nov 2026)
+
+- IC01: "siap sepantas" → "siap pasang dalam 3 hari bekerja".
+- AI01: "tersedia dalam satu badan" → "semua dalam satu"; produk babak 02 dibesarkan 50%.
+- AI01, AI02: nama AIS disebut "Ice" dalam VO (teks TTS "Coway Ice"; kapsyen kekal AIS).
+- AI02: "Satu badan" → "Satu mesin".
+- AI03, LP01: gambar produk divariasikan dengan gambar Google Flow (Nano Banana Pro, rujukan gambar rasmi): `assets/img/wp-semua-01/*-flow-*.jpg`.
+- LP01: "dalam badan berdiri" → "1 KG ais ready setiap masa".

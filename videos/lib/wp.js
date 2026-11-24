@@ -362,7 +362,7 @@
     const ph = mk(`<div style="width:1080px;height:1920px;overflow:hidden;position:relative"><img src="${IMG + c.src}" style="position:absolute;left:50%;top:50%;height:${c.ph || 1920}px;transform:translate(-50%,-50%)"></div>`, 'fx0');
     const im = ph.querySelector('img');
     const shade = mk(`<div style="width:1080px;height:1920px;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 42%,rgba(0,0,0,.62) 62%,rgba(0,0,0,.8) 100%)"></div>`, 'fx0');
-    const W = c.words.map(s => txt(s, c.size || 92, { w: c.w || 600, ls: '.06em', extra: 'text-shadow:0 4px 30px rgba(0,0,0,.5)' }));
+    const W = c.words.map((s, i) => txt(s, i ? (c.size2 || c.size || 92) : (c.size || 92), { w: c.w || 600, ls: '.06em', extra: 'text-shadow:0 4px 30px rgba(0,0,0,.5)' }));
     const [x0, y0, s0, x1, y1, s1] = c.kb || [0, 0, 1.1, 0, -40, 1.25];
     return (t, a, b) => {
       const vis = t > a - .35 && t < b + .35;
