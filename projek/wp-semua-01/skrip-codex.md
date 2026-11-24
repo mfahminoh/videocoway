@@ -13,7 +13,7 @@
 | CN02-04 | "Tangki lima liter, senang isi untuk rumah." | "Senang isi" bayangkan tangki diisi sendiri; brief tak sebut cara isi. | "Tangki dia lima liter." |
 | CS03-03 | "Air panas, sejuk, dan suhu bilik. Semua ada." | Baris 02 dah kata "tetap ada tiga suhu"; jadi ulang. | Kekal asal, atau buang "kapasiti masing-masing" → "Panas, sejuk, suhu bilik, tangki asing-asing." |
 
-**Perlu keputusan user:** CN03-01 hook "Nak minum terus, tak payah masak?" (Codex) lawan "Air paip rumah sewa, berani minum?" (asal). Kedua-dua sentuh isu keselamatan air minum tanpa dakwaan spesifik; versi Codex kurang menakutkan.
+**Keputusan user (25 Nov): kekal asal.** CN03-01 hook "Nak minum terus, tak payah masak?" (Codex) lawan "Air paip rumah sewa, berani minum?" (asal). Kedua-dua sentuh isu keselamatan air minum tanpa dakwaan spesifik; versi Codex kurang menakutkan.
 
 **Nota:** DZ02-01 baru ("Kenapa nak tunggu cerek?") masih sentuh cerek seperti DZ03 ("Dulu: tunggu cerek"). Boleh diterima kerana struktur berbeza (A lawan F), tapi jika nak 3 sudut betul-betul berbeza, DZ02 boleh guna "Tekan je. Terus ada."
 
