@@ -7,11 +7,11 @@ Doc pelan & skrip (editable): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk 
 |---|---|---|---|
 | Brief | ✅ | `brief.md` | 12 model dari laman Coway (24 Nov), struktur A–I |
 | Rujukan Pinterest | ⏳ user pilih | doc seksyen 6 | 16 calon; cadangan D1, E3, F1, G1, H1, I1 |
-| Skrip | ⏳ draf, user semak | `skrip.md` | Codex tulis, Claude semak fakta, lulus `semak_gaya.py` |
+| Skrip | ✅ lulus 24 Nov | `skrip.md` | user edit dalam doc; harga semua video = promo RM20 dah boleh pasang; lulus `semak_gaya.py` |
 | Video | — | | Batch 1: ICON ICE, AIS, Lucy Plus |
 
 ## Perlu disahkan
-- Harga AIS, Core Slim, Lucy Plus ([HARGA?] dalam skrip).
-- Promo RM20 / hantar & pasang percuma / 3 hari bekerja untuk model selain NeoN (tak digunakan buat masa ni).
+- Harga bulanan AIS, Core Slim, Lucy Plus (tak perlu untuk skrip sekarang, sebab semua video guna promo RM20).
+- Video sebut "promo bulan ni". Kalau pakej dijual selepas promo tamat, baris harga perlu dijana semula.
 - Gambar rasmi ICON ICE belum ada dalam brand brain.
 - Batch 9 video (3 model) dan bukan 10.

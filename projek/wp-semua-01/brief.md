@@ -49,7 +49,7 @@ Saiz: 11 model × 3 video = 33 video (NeoN dah siap: NE14–NE16, projek neon-mg
 | Core Plus (CHP-5721L) | RO, berdiri, tangki terbesar 21 L (3.6 / 7.1 / 10.4 L) | RM93 sebulan |
 | Lucy Plus (CHPI-620L) | RO + ais 1.0 kg, berdiri, panas/sejuk/bilik | [HARGA?] |
 
-Semua model: servis HEART (juruteknik datang ke rumah). Tawaran "hantar & pasang percuma" dan "sepantas 3 hari bekerja" hanya disahkan untuk NeoN — **jangan** guna untuk model lain buat masa ni.
+Semua model: servis HEART (juruteknik datang ke rumah). **Promo bulan ni (disahkan user 24 Nov 2026): RM20 dah boleh pasang, untuk semua model.** Baris harga setiap video guna promo ni, bukan harga bulanan. "Sepantas 3 hari bekerja" dipakai dalam IC01 atas permintaan user.
 
 ## Jangan
 - Dakwaan kesihatan atau peratus (99.99%, norovirus, bakteria), "paling laris", testimoni palsu.
