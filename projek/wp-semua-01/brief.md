@@ -16,6 +16,15 @@ Saiz: 11 model × 3 video = 33 video (NeoN dah siap: NE14–NE16, projek neon-mg
 | G | Listicle 3 sebab | Kad 1-2-3 bertukar, satu ciri satu kad dengan ikon, tutup dengan harga/promo |
 | H | Reveal premium | Close-up perlahan bahagian produk dalam cahaya lembut, perkataan pendek muncul, produk penuh didedah, harga |
 | I | Kira kos | Produk terapung, angka berpusing (sebulan → sehari), "BELI SEKARANG", harga |
+| J | Bandul tukar teks | Produk (atau kiub ais) tergantung pada tali dan berayun; setiap kali melintas, teks besar di belakang bertukar (soalan → jawapan, ciri demi ciri). Latar terang, minimal, huruf tebal. Rujukan R1. |
+| K | Teks keluar dari produk | Teks 3D tebal naik keluar dari muncung produk macam air/ais, dengan percikan kecil; ditutup kad CTA. Rujukan R2. |
+| L | Ledakan reveal (klip AI) | Benda cara lama (botol air, plastik ais, cerek) meletup jadi hujan serpihan, produk Coway muncul di tengah; tutup dengan babak harga HTML. Perlu klip Veo/Google Flow (`coway-video/formats/ai-klip.md`). Rujukan R3. |
+
+Rujukan tambahan dari user (24 Nov 2026), tidak disimpan dalam repo (hak cipta orang lain):
+- R1 · https://pin.it/3XW3OK3W0 (Mesh Sq, 13 s): blok logo berayun pada tali, teks bertukar setiap ayunan.
+- R2 · https://pin.it/Gs0NcM28w (pengasah pensel, 13 s): teks 3D keluar dari pengasah macam serutan, kemudian kad CTA.
+- R3 · https://pin.it/2udckTEJd (ecoally, 6 s): lori kotak meletup jadi tin dan kotak, cawan produk muncul.
+- R4 · https://pin.it/3cS2vWZhQx: pautan tak sampai ke pin (terus ke halaman utama Pinterest); perlu pautan semula.
 
 ## Pelan 33 video (sudut & hook draf; boleh ditulis semula jika ada hook lebih kuat)
 
