@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Panas, sejuk, ais. Satu mesin je.",
+  "cap": "*Panas, sejuk, ais*. Satu mesin je."
+ },
+ {
+  "id": "02",
+  "text": "Tekan air panas, suhu boleh pilih ikut keperluan.",
+  "cap": "Tekan air panas, *suhu boleh pilih* ikut keperluan."
+ },
+ {
+  "id": "03",
+  "text": "Tekan ais kecil atau besar, terus jatuh dalam gelas.",
+  "cap": "Tekan ais *kecil* atau *besar*, terus jatuh dalam gelas."
+ },
+ {
+  "id": "04",
+  "text": "Air biasa pun ada, dengan isipadu seratus dua puluh lima hingga seribu mililiter.",
+  "cap": "Air biasa pun ada, isipadu *125 hingga 1000 ml*."
+ },
+ {
+  "id": "05",
+  "text": "Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "*Promo bulan ni*, *RM20* dah boleh pasang. WhatsApp saya."
+ }
+]

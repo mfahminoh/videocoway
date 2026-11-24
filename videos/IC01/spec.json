@@ -1,0 +1,90 @@
+{
+ "slug": "tak-payah-beli-ais",
+ "player": "mg",
+ "mg": "wp-minuman-ais",
+ "voice": "Orus",
+ "style": "Say in Malaysian Malay, as a friendly and confident young man on TikTok, relaxed and fairly quick, smiling",
+ "bpm": 118,
+ "cues": {
+  "l1": "@01",
+  "m1": "@01%45",
+  "l2": "@02",
+  "m2": "@02%45",
+  "l3": "@03",
+  "m3": "@03%45",
+  "l4": "@04",
+  "m4": "@04%45",
+  "l5": "@05",
+  "m5": "@05%45",
+  "slam": "@01%25",
+  "price": "@05%10",
+  "badge": "@05%30",
+  "btn": "@05%60"
+ },
+ "sfx": [
+  [
+   "whoosh",
+   "l1-0.1",
+   0.22
+  ],
+  [
+   "impact",
+   "slam",
+   0.32
+  ],
+  [
+   "whoosh",
+   "l2-0.12",
+   0.2
+  ],
+  [
+   "pop",
+   "m2",
+   0.22,
+   900
+  ],
+  [
+   "whoosh",
+   "l3-0.12",
+   0.2
+  ],
+  [
+   "pop",
+   "m3",
+   0.22,
+   1000
+  ],
+  [
+   "whoosh",
+   "l4-0.12",
+   0.2
+  ],
+  [
+   "pop",
+   "m4",
+   0.22,
+   1100
+  ],
+  [
+   "whoosh",
+   "l5-0.12",
+   0.24
+  ],
+  [
+   "impact",
+   "price",
+   0.3
+  ],
+  [
+   "chaching",
+   "badge",
+   0.3
+  ],
+  [
+   "pop",
+   "btn",
+   0.3,
+   800
+  ]
+ ]
+}

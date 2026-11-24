@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>LP01 · wp-minuman-ais</title>
+<!-- Dijana oleh videos/wp_batch.py (jangan edit tangan). Enjin: videos/lib/wp.js -->
+<style>
+@font-face { font-family: Pop; font-weight: 500; src: url(../../assets/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Pop; font-weight: 600; src: url(../../assets/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Pop; font-weight: 700; src: url(../../assets/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Pop; font-weight: 800; src: url(../../assets/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+.layer, .bgl { position: absolute; inset: 0; }
+.bgl { opacity: 0; }
+.a { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform, opacity; }
+#chrome .el { position: absolute; }
+#logo { left: 60px; top: 70px; width: 210px; }
+#cap { left: 0; width: 1080px; top: 1520px; height: 170px; display: flex; align-items: center; justify-content: center; padding: 0 70px; }
+#capText { display: inline-block; background: rgba(255,255,255,.96); color: #10233F; font: 800 50px/1.18 Pop; text-align: center;
+  padding: 12px 30px 16px; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+#capText b { color: #0B8FD8; font-weight: 800; }
+#fine { left: 0; width: 1080px; top: 1790px; text-align: center; font: 500 26px Pop; color: rgba(255,255,255,.9); text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+</style></head>
+<body><div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs id="defs"></defs></svg>
+<div id="chrome" class="layer">
+  <img id="logo" class="el" src="../../assets/img/neon-mg-01/coway-logo-white.png">
+  <div class="el" id="cap"><div id="capText"></div></div>
+  <div class="el" id="fine"></div>
+</div>
+</div>
+<script src="timing.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="../lib/mg.js"></script>
+<script src="../lib/wp.js"></script>
+<script>
+const CFG = {
+ "bg": [
+  "#F3D9C8",
+  "#B98C72"
+ ],
+ "product": {
+  "src": "../../assets/img/wp-semua-01/lucyplus-full.png",
+  "h": 1080
+ },
+ "splat": [
+  1
+ ],
+ "scenes": [
+  {
+   "type": "hookIce",
+   "text": "KENDURI?",
+   "sub": "Ais dah ada sendiri",
+   "size": 170
+  },
+  {
+   "type": "hero",
+   "x": 330,
+   "y": 830,
+   "h": 1120,
+   "title": "AIS|1 KG",
+   "sub": "badan berdiri",
+   "tx": 760,
+   "ty": 760,
+   "tsize": 130,
+   "bg": [
+    "#9BE3FF",
+    "#1B7FD0"
+   ]
+  },
+  {
+   "type": "words",
+   "words": [
+    [
+     "PANAS",
+     "#F0533F"
+    ],
+    [
+     "SEJUK",
+     "#1E88E5"
+    ],
+    [
+     "SUHU BILIK",
+     "#12A89A"
+    ]
+   ],
+   "px": 820,
+   "py": 830,
+   "h": 900,
+   "wx": 380,
+   "size": 96,
+   "bg": [
+    "#FFE7D6",
+    "#E3A07C"
+   ]
+  },
+  {
+   "type": "stat",
+   "big": "RO",
+   "sub": "ngam rumah ramai orang",
+   "n": 10,
+   "bg": [
+    "#7FD7FF",
+    "#0A63B5"
+   ]
+  },
+  {
+   "type": "promo",
+   "lineup": [
+    {
+     "src": "../../assets/img/wp-semua-01/lucyplus-full.png",
+     "h": 1000
+    }
+   ],
+   "ux": 270,
+   "uy": 1000,
+   "tx": 710,
+   "ts": 0.68,
+   "ty": 90
+  }
+ ],
+ "fine": "*Promo bulan ni. Tertakluk terma & syarat."
+};
+window.READY = Promise.all([
+  document.fonts.load('800 100px Pop'), document.fonts.load('700 60px Pop'), document.fonts.load('600 40px Pop'), document.fonts.load('500 24px Pop'),
+]).then(() => WP.start(CFG));
+</script>
+</body></html>

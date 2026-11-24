@@ -104,9 +104,12 @@ def check(vid, max_s=None):
         err.append(f"spec merujuk @{ref} tapi tiada baris id '{ref}'")
     els = spec.get("els", [])
     if mg:   # halaman ditulis tangan: semak gaya, cue dan CTA dalam index.html
+        for lib in re.findall(r'src="\.\./lib/(\w+)\.js"', page or ""):   # enjin bersama (contoh wp.js) dikira sebahagian halaman
+            if lib not in ("engine", "mg") and (ROOT / "videos" / "lib" / f"{lib}.js").exists():
+                page += (ROOT / "videos" / "lib" / f"{lib}.js").read_text()
         if not page:
             err.append(f"player mg perlukan videos/{vid}/index.html")
-        if spec.get("mg") and not (MG_STYLES / f"{spec['mg']}.md").exists():
+        if spec.get("mg") and not spec["mg"].startswith(("custom-", "wp-")) and not (MG_STYLES / f"{spec['mg']}.md").exists():
             err.append(f"gaya mg '{spec['mg']}' tiada dalam reference/mg-styles-15/prompts/")
         cues = spec.get("cues", {})
         used = {s[1].split("+")[0].split("-")[0] for s in spec.get("sfx", []) if isinstance(s[1], str) and not s[1].startswith("@")}

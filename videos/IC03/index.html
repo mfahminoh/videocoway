@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>IC03 · wp-callout</title>
+<!-- Dijana oleh videos/wp_batch.py (jangan edit tangan). Enjin: videos/lib/wp.js -->
+<style>
+@font-face { font-family: Pop; font-weight: 500; src: url(../../assets/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Pop; font-weight: 600; src: url(../../assets/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Pop; font-weight: 700; src: url(../../assets/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Pop; font-weight: 800; src: url(../../assets/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+.layer, .bgl { position: absolute; inset: 0; }
+.bgl { opacity: 0; }
+.a { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform, opacity; }
+#chrome .el { position: absolute; }
+#logo { left: 60px; top: 70px; width: 210px; }
+#cap { left: 0; width: 1080px; top: 1520px; height: 170px; display: flex; align-items: center; justify-content: center; padding: 0 70px; }
+#capText { display: inline-block; background: rgba(255,255,255,.96); color: #10233F; font: 800 50px/1.18 Pop; text-align: center;
+  padding: 12px 30px 16px; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+#capText b { color: #0B8FD8; font-weight: 800; }
+#fine { left: 0; width: 1080px; top: 1790px; text-align: center; font: 500 26px Pop; color: rgba(255,255,255,.9); text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+</style></head>
+<body><div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs id="defs"></defs></svg>
+<div id="chrome" class="layer">
+  <img id="logo" class="el" src="../../assets/img/neon-mg-01/coway-logo-white.png">
+  <div class="el" id="cap"><div id="capText"></div></div>
+  <div class="el" id="fine"></div>
+</div>
+</div>
+<script src="timing.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="../lib/mg.js"></script>
+<script src="../lib/wp.js"></script>
+<script>
+const CFG = {
+ "bg": [
+  "#6B7682",
+  "#262C33"
+ ],
+ "product": {
+  "src": "../../assets/img/wp-semua-01/iconice-gray.png",
+  "h": 900
+ },
+ "lineup": [
+  {
+   "src": "../../assets/img/wp-semua-01/iconice-white.png",
+   "h": 470
+  },
+  {
+   "src": "../../assets/img/wp-semua-01/iconice-pink.png",
+   "h": 470
+  },
+  {
+   "src": "../../assets/img/wp-semua-01/iconice-blue.png",
+   "h": 470
+  },
+  {
+   "src": "../../assets/img/wp-semua-01/iconice-gray.png",
+   "h": 470
+  }
+ ],
+ "scenes": [
+  {
+   "type": "callout",
+   "stay": true,
+   "y": 800,
+   "labels": [
+    {
+     "text": "PANAS",
+     "ax": -0.02,
+     "ay": -0.28,
+     "lx": 170,
+     "ly": 300,
+     "col": "#F0533F",
+     "ink": "#fff"
+    },
+    {
+     "text": "SEJUK",
+     "ax": 0.14,
+     "ay": -0.28,
+     "lx": 900,
+     "ly": 300,
+     "col": "#1E88E5",
+     "ink": "#fff"
+    },
+    {
+     "text": "AIS",
+     "ax": 0.0,
+     "ay": 0.06,
+     "lx": 870,
+     "ly": 1330,
+     "col": "#fff"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "stay": true,
+   "keep": true,
+   "y": 800,
+   "labels": [
+    {
+     "text": "45 · 70 · 80 · 90°C",
+     "ax": -0.02,
+     "ay": -0.28,
+     "lx": 540,
+     "ly": 230,
+     "col": "#F0533F",
+     "ink": "#fff",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "stay": true,
+   "keep": true,
+   "y": 800,
+   "labels": [
+    {
+     "text": "AIS KECIL",
+     "ax": -0.06,
+     "ay": 0.06,
+     "lx": 230,
+     "ly": 1330,
+     "col": "#fff",
+     "at": 0.15
+    },
+    {
+     "text": "AIS BESAR",
+     "ax": 0.06,
+     "ay": 0.06,
+     "lx": 850,
+     "ly": 1330,
+     "col": "#fff",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "stay": true,
+   "keep": true,
+   "y": 800,
+   "labels": [
+    {
+     "text": "AIR BIASA",
+     "ax": 0.05,
+     "ay": -0.28,
+     "lx": 840,
+     "ly": 230,
+     "col": "#12A89A",
+     "ink": "#fff",
+     "at": 0.1
+    },
+    {
+     "text": "125–1000 ML",
+     "ax": 0.2,
+     "ay": -0.28,
+     "lx": 540,
+     "ly": 1330,
+     "col": "#fff",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "promo",
+   "gap": 250,
+   "uy": 1080,
+   "bg": [
+    "#4FC3F7",
+    "#0B4DA2"
+   ]
+  }
+ ],
+ "fine": "*Promo bulan ni. Tertakluk terma & syarat."
+};
+window.READY = Promise.all([
+  document.fonts.load('800 100px Pop'), document.fonts.load('700 60px Pop'), document.fonts.load('600 40px Pop'), document.fonts.load('500 24px Pop'),
+]).then(() => WP.start(CFG));
+</script>
+</body></html>

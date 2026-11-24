@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Empat warna. Ais keluar sekali tekan.",
+  "cap": "*4 warna*. Ais keluar *sekali tekan*."
+ },
+ {
+  "id": "02",
+  "text": "Pilih Ice White, Ice Gray, Ice Blue, atau Ice Pink.",
+  "cap": "Pilih *Ice White*, *Ice Gray*, *Ice Blue*, atau *Ice Pink*."
+ },
+ {
+  "id": "03",
+  "text": "Air panas pun ada, dari empat puluh lima sampai sembilan puluh darjah.",
+  "cap": "Air panas pun ada, dari *45* sampai *90°C*."
+ },
+ {
+  "id": "04",
+  "text": "Nak sejuk atau suhu bilik, tekan ikut masa.",
+  "cap": "Nak *sejuk* atau *suhu bilik*, tekan ikut masa."
+ },
+ {
+  "id": "05",
+  "text": "Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "*Promo bulan ni*, *RM20* dah boleh pasang. WhatsApp saya."
+ }
+]

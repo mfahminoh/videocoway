@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>AI03 · wp-listicle</title>
+<!-- Dijana oleh videos/wp_batch.py (jangan edit tangan). Enjin: videos/lib/wp.js -->
+<style>
+@font-face { font-family: Pop; font-weight: 500; src: url(../../assets/fonts/Poppins-Medium.ttf); }
+@font-face { font-family: Pop; font-weight: 600; src: url(../../assets/fonts/Poppins-SemiBold.ttf); }
+@font-face { font-family: Pop; font-weight: 700; src: url(../../assets/fonts/Poppins-Bold.ttf); }
+@font-face { font-family: Pop; font-weight: 800; src: url(../../assets/fonts/Poppins-ExtraBold.ttf); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0B4DA2; }
+.layer, .bgl { position: absolute; inset: 0; }
+.bgl { opacity: 0; }
+.a { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform, opacity; }
+#chrome .el { position: absolute; }
+#logo { left: 60px; top: 70px; width: 210px; }
+#cap { left: 0; width: 1080px; top: 1520px; height: 170px; display: flex; align-items: center; justify-content: center; padding: 0 70px; }
+#capText { display: inline-block; background: rgba(255,255,255,.96); color: #10233F; font: 800 50px/1.18 Pop; text-align: center;
+  padding: 12px 30px 16px; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+#capText b { color: #0B8FD8; font-weight: 800; }
+#fine { left: 0; width: 1080px; top: 1790px; text-align: center; font: 500 26px Pop; color: rgba(255,255,255,.9); text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+</style></head>
+<body><div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs id="defs"></defs></svg>
+<div id="chrome" class="layer">
+  <img id="logo" class="el" src="../../assets/img/neon-mg-01/coway-logo-white.png">
+  <div class="el" id="cap"><div id="capText"></div></div>
+  <div class="el" id="fine"></div>
+</div>
+</div>
+<script src="timing.js"></script>
+<script src="../lib/engine.js"></script>
+<script src="../lib/mg.js"></script>
+<script src="../lib/wp.js"></script>
+<script>
+const CFG = {
+ "bg": [
+  "#7FD7FF",
+  "#0B6FC0"
+ ],
+ "product": {
+  "src": "../../assets/img/wp-semua-01/ais-gray.png",
+  "h": 720
+ },
+ "scenes": [
+  {
+   "type": "card",
+   "title": "3 SEBAB|AIS SENDIRI|LAGI SENANG",
+   "bg": [
+    "#FFD36B",
+    "#F08A1C"
+   ],
+   "ty": 1320,
+   "tsize": 100,
+   "y": 700,
+   "h": 600
+  },
+  {
+   "type": "card",
+   "n": "1",
+   "title": "AIS 0.7 KG",
+   "bg": [
+    "#8FE3FF",
+    "#1593E6"
+   ],
+   "seed": 1
+  },
+  {
+   "type": "card",
+   "n": "2",
+   "title": "3 SUHU",
+   "chips": [
+    "PANAS",
+    "SEJUK",
+    "SUHU BILIK"
+   ],
+   "bg": [
+    "#FF9F7A",
+    "#E0432E"
+   ],
+   "ink": "#C2321F",
+   "ice": 4,
+   "seed": 2
+  },
+  {
+   "type": "card",
+   "n": "3",
+   "title": "RO + UV",
+   "bg": [
+    "#A99BFF",
+    "#4B32C8"
+   ],
+   "ink": "#4B32C8",
+   "seed": 3
+  },
+  {
+   "type": "promo",
+   "lineup": [
+    {
+     "src": "../../assets/img/wp-semua-01/ais-gray.png",
+     "h": 700
+    }
+   ],
+   "uy": 1050
+  }
+ ],
+ "fine": "*Promo bulan ni. Tertakluk terma & syarat."
+};
+window.READY = Promise.all([
+  document.fonts.load('800 100px Pop'), document.fonts.load('700 60px Pop'), document.fonts.load('600 40px Pop'), document.fonts.load('500 24px Pop'),
+]).then(() => WP.start(CFG));
+</script>
+</body></html>

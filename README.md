@@ -30,6 +30,7 @@ Kerja baru: mula dari branch ini, dan gabung balik ke sini bila siap.
 | **Poster iklan Meta** | `posters/` | `posters/*.jpg` |
 | **Gaya motion graphic `mg`** (15 gaya mg-styles-15) — contoh NL01FV Flat Vector, NEL08 Liquid | `videos/lib/mg.js`, `videos/NL01FV/`, `videos/NEL08/`, `reference/mg-styles-15/`, `reference/opus-video-prompts.md` | `out/mg/` |
 | **NeoN remake 3 iklan mg** (`neon-mg-01`) — NE14 hero gradient, NE15 kinetic green, NE16 ring carousel; pakej video | `projek/neon-mg-01/`, `videos/NE14–NE16/`, `assets/img/neon-mg-01/` | `out/neon-mg-01/` |
+| **Semua penapis air batch 1** (`wp-semua-01`) — ICON ICE, AIS, Lucy Plus × 3 (IC01–03, AI01–03, LP01–03), enjin `videos/lib/wp.js`; pakej video | `projek/wp-semua-01/`, `videos/wp_batch.py`, `videos/IC0*/AI0*/LP0*`, `assets/img/wp-semua-01/` | `out/wp-semua-01/` |
 | Rujukan & iklan | `reference/`, `ads/`, `iklan_meta_whatsapp.md` | — |
 
 **Projek baru:** ikut aliran skill dalam [`projek/README.md`](projek/README.md): `coway-riset` → `coway-persona-produk` → `coway-skrip` → `coway-video` → `coway-poster` → `coway-threads` → `coway-iklan`. Persona induk: [`research/persona.md`](research/persona.md).

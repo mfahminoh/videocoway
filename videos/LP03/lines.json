@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Dulu, beli ais seplastik. Sekarang, tekan je.",
+  "cap": "*Dulu*: beli ais seplastik. *Sekarang*: tekan je."
+ },
+ {
+  "id": "02",
+  "text": "Lucy Plus buat ais satu kilogram bila nak minum sejuk.",
+  "cap": "Lucy Plus buat ais *1 kg* bila nak minum sejuk."
+ },
+ {
+  "id": "03",
+  "text": "Air panas, sejuk, dan suhu bilik semua ada.",
+  "cap": "Air *panas*, *sejuk*, dan *suhu bilik* semua ada."
+ },
+ {
+  "id": "04",
+  "text": "Berdiri, guna penapis RO, dan sesuai untuk rumah besar.",
+  "cap": "*Berdiri*, guna penapis *RO*, sesuai untuk *rumah besar*."
+ },
+ {
+  "id": "05",
+  "text": "Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "*Promo bulan ni*, *RM20* dah boleh pasang. WhatsApp saya."
+ }
+]

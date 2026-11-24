@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Ais, sejuk, panas. Satu badan.",
+  "cap": "*Ais, sejuk, panas*. Satu badan."
+ },
+ {
+  "id": "02",
+  "text": "Suhu bilik pun ada, jadi tak payah tukar mesin.",
+  "cap": "*Suhu bilik* pun ada, jadi tak payah tukar mesin."
+ },
+ {
+  "id": "03",
+  "text": "Coway AIS gabungkan penapis RO, UV, dan pembuat ais.",
+  "cap": "Coway AIS gabungkan *RO*, *UV*, dan *pembuat ais*."
+ },
+ {
+  "id": "04",
+  "text": "Pilih Pebble Gray atau Porcelain White untuk dapur.",
+  "cap": "Pilih *Pebble Gray* atau *Porcelain White* untuk dapur."
+ },
+ {
+  "id": "05",
+  "text": "Promo bulan ni, dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "*Promo bulan ni*, *RM20* dah boleh pasang. WhatsApp saya."
+ }
+]

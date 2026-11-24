@@ -6,12 +6,18 @@ Doc pelan & skrip (editable): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk 
 | Langkah | Status | Fail | Nota |
 |---|---|---|---|
 | Brief | ✅ | `brief.md` | 12 model dari laman Coway (24 Nov), struktur A–I |
-| Rujukan Pinterest | ⏳ user pilih | doc seksyen 6 | 16 calon; cadangan D1, E3, F1, G1, H1, I1 |
+| Rujukan Pinterest | ✅ 24 Nov | doc seksyen 6 | D1, E3, F1, G1, H1 (I1 belum diguna dalam batch 1) |
 | Skrip | ✅ lulus 24 Nov | `skrip.md` | user edit dalam doc; harga semua video = promo RM20 dah boleh pasang; lulus `semak_gaya.py` |
-| Video | — | | Batch 1: ICON ICE, AIS, Lucy Plus |
+| Video batch 1 | ⏳ review | `out/wp-semua-01/` | IC01–03, AI01–03, LP01–03 (9 video, 18–21 s). Review: https://claude.ai/artifact/VV5MjAMSTsQhAjyPoFXzA1 |
 
 ## Perlu disahkan
 - Harga bulanan AIS, Core Slim, Lucy Plus (tak perlu untuk skrip sekarang, sebab semua video guna promo RM20).
 - Video sebut "promo bulan ni". Kalau pakej dijual selepas promo tamat, baris harga perlu dijana semula.
 - Gambar rasmi ICON ICE belum ada dalam brand brain.
 - Batch 9 video (3 model) dan bukan 10.
+
+## Nota pengeluaran batch 1
+- Enjin bersama `videos/lib/wp.js` (babak: hookIce, hero, words, stat, timer, callout, ring, card, split, photo, promo). Konfigurasi setiap video dalam `videos/wp_batch.py` (`CFG`), yang menjana `index.html`. Batch 2–4 cuma tambah konfigurasi.
+- Gambar dalam `assets/img/wp-semua-01/`: ICON ICE 4 warna dipotong dari gambar rasmi coway.com.my (s14-bg), Lucy Plus dipotong dari gambar rasmi (bahagian bawah terpotong pada sumber), AIS dari `assets/img/ais.png`.
+- Transkrip Gemini gagal (HTTP 403) pada 24 Nov. Sebutan "Coway", "ICON ICE" dan "Lucy Plus" perlu didengar semasa review.
+- LP03 dijana semula TTS sekali (take pertama 28 s, terlalu perlahan).
