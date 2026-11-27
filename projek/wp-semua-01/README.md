@@ -1,7 +1,8 @@
 # wp-semua-01 · Semua penapis air Coway × 3 video
 
 Pakej video untuk dijual kepada ejen. 11 model × 3 video = 33 video (NeoN dah ada: neon-mg-01, NE14–NE16).
-Doc pelan & skrip (editable): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk (tab "Skrip 33 video")
+**Tempat baca & review skrip (tetap): Google Sheet** https://docs.google.com/spreadsheets/d/1lLHro8CYoWJkrvjxJr2yS7u39cOEoUwZ2mLqnxBbYjo/edit (satu baris satu video; user isi lajur "Keputusan awak" dan "Komen awak"). Setiap kali `skrip.md` berubah, kemas kini sheet ni juga.
+Doc pelan (rujukan lama): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk
 
 | Langkah | Status | Fail | Nota |
 |---|---|---|---|
