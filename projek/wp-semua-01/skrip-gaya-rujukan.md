@@ -31,7 +31,9 @@ Peraturan yang dipakai dalam draf ini:
 - Guna "korang" dan "ni". "Saya" dalam CTA je. Tiada "aku", kerana video ni bukan testimoni sebenar.
 - Fakta hanya dari `brief.md`. Dakwaan dalam video rujukan yang tiada dalam brief tak diambil.
 
-**Kesan pada panjang video:** 54–63 perkataan setiap video. Pada kelajuan rujukan (±3.5 perkataan sesaat), panjangnya kekal 16–18 s. Pada kelajuan TTS kita sekarang (±2.4), video jadi ±24 s. Arahan suara (`style`) perlu minta laju macam borak WhatsApp voice note. Semak `segments.json` selepas `--tts`; kalau lebih 20 s, buang ayat 4 dulu.
+**Kesan pada panjang video:** 54–63 perkataan setiap video. Pada kelajuan rujukan (±3.5 perkataan sesaat), video jadi ±16–18 s; pada kelajuan TTS kita sekarang (±2.4), jadi ±24 s. **Keputusan user (28 Nov 2026): panjang boleh lebih dari 20 s ikut kesesuaian**, jadi ayat tak dipotong untuk kejar had masa. Arahan suara (`style`) tetap minta nada borak santai, bukan baca iklan.
+
+Ujian TTS (28 Nov 2026, NP01, gemini-3.8-flash-tts, suara Orus, `style` sama dengan IC01): **19.5 s untuk 63 perkataan (±3.2 perkataan sesaat)**. Jadi 6 video ni dijangka ±17–20 s. TTS berfungsi; hanya transkripsi yang ditolak (403).
 
 ## Neo Plus
 

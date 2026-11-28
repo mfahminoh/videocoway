@@ -1,7 +1,7 @@
 # Brief: Semua penapis air Coway × 3 video — wp-semua-01
 
 Tarikh: 24 Nov 2026 · Tujuan: **pakej video untuk dijual kepada ejen** (tiada nama ejen, CTA "WhatsApp saya") · Audiens video: pelanggan akhir (keluarga)
-Saiz: 11 model × 3 video = 33 video (NeoN dah siap: NE14–NE16, projek neon-mg-01). Panjang setiap video **15–20 saat** (±4–6 baris VO, ±35–50 patah perkataan).
+Saiz: 11 model × 3 video = 33 video (NeoN dah siap: NE14–NE16, projek neon-mg-01). Panjang setiap video **15–20 saat** (±4–6 baris VO, ±35–50 patah perkataan). **28 Nov 2026 (keputusan user): panjang boleh lebih ikut kesesuaian skrip**, contohnya skrip gaya rujukan TikTok (`skrip-gaya-rujukan.md`) yang ±54–63 perkataan.
 
 ## Struktur (dari video rujukan motion graphic produk)
 
