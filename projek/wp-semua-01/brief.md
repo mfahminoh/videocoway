@@ -24,6 +24,7 @@ Rujukan tambahan dari user (24 Nov 2026), tidak disimpan dalam repo (hak cipta o
 - R1 · https://pin.it/3XW3OK3W0 (Mesh Sq, 13 s): blok logo berayun pada tali, teks bertukar setiap ayunan.
 - R2 · https://pin.it/Gs0NcM28w (pengasah pensel, 13 s): teks 3D keluar dari pengasah macam serutan, kemudian kad CTA.
 - R3 · https://pin.it/2udckTEJd (ecoally, 6 s): lori kotak meletup jadi tin dan kotak, cawan produk muncul.
+- R5 · https://pin.it/76WuxYmZz (28 Nov 2026, ±27 s): latar kelabu muda, objek 3D ganti satu huruf dalam kata besar, kamera masuk ke objek, senarai pendek muncul satu-satu dalam serif condong. Jadi MG26 dalam `bank-mg.md`.
 - R4 · https://pin.it/3cS2vWZhQx: pautan tak sampai ke pin (terus ke halaman utama Pinterest); perlu pautan semula.
 
 ## Pelan 33 video (sudut & hook draf; boleh ditulis semula jika ada hook lebih kuat)

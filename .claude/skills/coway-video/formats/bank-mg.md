@@ -31,11 +31,12 @@ Sasaran 30 gaya (keputusan user 28 Nov 2026). MG21–MG30 belum ada sampel; seti
 | MG23 | Ledakan reveal | Dirancang | Cerek atau botol meletup jadi serpihan, produk muncul di tengah. | OM02 "air panas tak cukup?" | Pinterest R3 (L) | Berat (klip AI Veo/Flow) |
 | MG24 | Kira kos | Dirancang | Produk terapung, angka berpusing dari sebulan ke sehari. | NP03 "bajet ketat?" | Pinterest I1 (I) | Sederhana |
 | MG25 | Paperclip explainer | Dirancang | Kertas, klip dan carta ringkas macam papan nota. | RO vs Nanotrap | mg 19-paperclip | Berat (tulis tangan) |
-| MG26 | Isometrik | Dirancang | Rumah dan dapur isometrik, laluan bergerak. | Juruteknik HEART datang ke rumah | mg 03-isometric | Berat (tulis tangan) |
+| MG26 | Objek dalam kata | Dirancang | Latar kelabu muda bersih; produk ganti satu huruf dalam kata besar, kamera masuk ke produk, kemudian senarai ciri muncul satu-satu dalam huruf serif condong. | OM03 geng kopi: cawan ganti huruf O, senarai panas · sejuk · mineral | Pinterest R5 | Sederhana |
 | MG27 | Kolaj | Dirancang | Kertas potong bersama gambar produk rasmi. | Rumah ada budak kecik | mg 06-collage | Berat (tulis tangan) |
 | MG28 | Aurora glass | Dirancang | Kaca lut sinar dengan cahaya aurora. | RO + UV Villaem 3 | mg 12-aurora-glass | Berat (tulis tangan) |
 | MG29 | HUD imbasan | Dirancang | Antara muka imbasan, garisan dan label teknikal. | Air paip rumah sewa (tanpa angka kesihatan) | mg 22-hud | Berat (tulis tangan) |
 | MG30 | Line art | Dirancang | Satu garisan melukis produk sedikit demi sedikit. | Glaze, Villaem 3 | mg 02-line-art | Berat (tulis tangan) |
 
 Enjin: templat hype → `videos/remake.py`; infografik → `videos/build_video.py` (`scenes`); cerita foto → `videos/peti_ais.py`; gaya mg → `videos/<ID>/index.html` + `videos/lib/mg.js` ([mg-gaya.md](mg-gaya.md)); susun atur pakej → `videos/lib/wp.js` (`videos/wp_batch.py`, `videos/wp_np_batch.py`).
-Rujukan Pinterest R1–R3 dan I1: lihat `projek/wp-semua-01/brief.md` (video asal tidak disimpan, hak cipta).
+Rujukan Pinterest R1–R3, R5 dan I1: lihat `projek/wp-semua-01/brief.md` (video asal tidak disimpan, hak cipta).
+MG26 asalnya Isometrik (mg 03-isometric); diganti dengan R5 atas permintaan user (28 Nov 2026).
