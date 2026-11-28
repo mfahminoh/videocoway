@@ -384,7 +384,7 @@
       `<path d="M0 0 L${800 * Math.cos(i * .349)} ${800 * Math.sin(i * .349)} L${800 * Math.cos(i * .349 + .17)} ${800 * Math.sin(i * .349 + .17)}Z" fill="rgba(255,255,255,.07)"/>`).join('')}</svg>`, 'fx0');
     const L = (c.lineup || cfg.lineup || [cfg.product]);
     const units = L.map(p => img(p.src, p.h, 'filter:drop-shadow(0 40px 40px rgba(0,20,60,.4))'));
-    const F = iceField(7, 77, { size: [80, 140], area: [0, 700, 1080, 1400], layer: 'fx0', blurNear: false });
+    const F = iceField(c.ice ?? 7, 77, { size: [80, 140], area: [0, 700, 1080, 1400], layer: 'fx0', blurNear: false });
     const pre = txt(c.pre || 'PROMO BULAN NI', 58, { w: 800, extra: 'background:#FFD400;color:#0B2F6B;padding:14px 34px 18px;border-radius:14px;letter-spacing:.04em' });
     const rm = mk(`<div style="font:800 270px/1 Pop;letter-spacing:-.03em;color:#fff;text-shadow:0 12px 0 rgba(0,40,100,.35)">RM20<sup style="font-size:110px;vertical-align:top;position:relative;top:24px">*</sup></div>`, 'top');
     const bar = txt(c.sub || 'DAH BOLEH PASANG', 70, { w: 800, extra: 'background:#E6007E;color:#fff;padding:16px 40px 20px;border-radius:16px;box-shadow:0 10px 0 #9C0057' });

@@ -38,6 +38,8 @@ Ujian TTS (28 Nov 2026, NP01, gemini-3.8-flash-tts, suara Orus, `style` sama den
 ## Neo Plus
 
 ### NP01 · Struktur A · Panas boleh, sejuk boleh
+Dalam video, baris 05 dan 06 digabung jadi satu baris VO kerana enjin `videos/lib/wp.js` terima 5 baris (`videos/wp_np_batch.py`).
+
 | # | VO | Teks skrin | Visual |
 |---|---|---|---|
 | 01 | Nak air panas boleh, air sejuk boleh. | PANAS BOLEH · SEJUK BOLEH | Kotak petikan di atas; Neo Plus masuk dari tepi atas gradien biru. |

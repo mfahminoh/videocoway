@@ -9,7 +9,8 @@ Doc pelan (rujukan lama): https://claude.ai/artifact/STEoMCRGQdwwHXk6EZ9AJk
 | Brief | ✅ | `brief.md` | 12 model dari laman Coway (24 Nov), struktur A–I |
 | Rujukan Pinterest | ✅ 24 Nov | doc seksyen 6 | D1, E3, F1, G1, H1 (I1 belum diguna dalam batch 1) |
 | Skrip | ✅ lulus 24 Nov | `skrip.md` | user edit dalam doc; harga semua video = promo RM20 dah boleh pasang; lulus `semak_gaya.py`. 25 Nov: 28 baris VO dihaluskan ikut second opinion Codex (`skrip-codex.md`), dalam `skrip.md` dan doc; hook CN03 kekal asal (keputusan user) |
-| Skrip gaya rujukan TikTok | ⏳ draf 28 Nov | `skrip-gaya-rujukan.md` | NP01–03 & OM01–03 ditulis semula ikut 5 video TikTok rujukan (ayat ±13 perkataan, kata hubung kalau/sebab/so/tapi, "korang" + "ni"). 54–63 perkataan setiap video, jadi TTS perlu laju (±3.5 perkataan sesaat) untuk kekal ≤ 20 s. Review dalam tab "Gaya rujukan TikTok (draf)" dalam Google Sheet. Rujukan tidak disimpan (hak cipta) |
+| Skrip gaya rujukan TikTok | ⏳ draf 28 Nov | `skrip-gaya-rujukan.md` | NP01–03 & OM01–03 ditulis semula ikut 5 video TikTok rujukan (ayat ±13 perkataan, kata hubung kalau/sebab/so/tapi, "korang" + "ni"). 54–63 perkataan setiap video, jadi TTS perlu laju (±3.5 perkataan sesaat) untuk kekal ≤ 20 s. Review dalam tab "Gaya rujukan TikTok (draf)" dalam Google Sheet. Rujukan tidak disimpan (hak cipta). 28 Nov: panjang boleh lebih 20 s (keputusan user) |
+| Video gaya rujukan | ⏳ NP01 sahaja (ujian) | `videos/wp_np_batch.py`, `out/wp-semua-01/NP01_*` | User minta 1 video dulu. VO 20.6 s (Orus), video 23.1 s. Render guna `/Users/Fahmi/Claude/VideoCoway/.venv/bin/python` (ada Playwright). Sebutan belum disemak (transkripsi Gemini 403) |
 | Video batch 1 | ⏳ review 2 | `out/wp-semua-01/` | IC01–03, AI01–03, LP01–03 (9 video). Review 1 (24 Nov): IC02, IC03, LP02, LP03 lulus; IC01, AI01–03, LP01 dibaiki. Review: https://claude.ai/artifact/VV5MjAMSTsQhAjyPoFXzA1 |
 
 ## Perlu disahkan
