@@ -29,6 +29,7 @@ Skrip belum diluluskan atau tiada → berhenti dan guna `coway-skrip`. Jangan tu
 Gaya `hype` boleh guna gambar latar penuh: `{"image": "<kod>/a_hook.jpg", "color": "k-ink", "shade": true}` (`shade` menggelapkan atas & bawah supaya teks jelas, sama seperti `scenes`).
 
 Ikut "Format cadangan" dalam `skrip.md`; variasikan dalam satu batch supaya iklan boleh diuji. Format baru (contohnya 3D) ditambah sebagai fail dalam `formats/`.
+Katalog semua gaya dengan sampel: [`formats/bank-mg.md`](formats/bank-mg.md) (MG01–MG30).
 Format `mg`: langkah 1, 3 dan 4 di bawah diganti dengan langkah dalam [`formats/mg-gaya.md`](formats/mg-gaya.md) (cue sheet dalam `spec.json`, halaman `index.html`, stills dengan `render.py`). Langkah 2 (VO), 5 dan 6 kekal sama.
 Rujukan elemen, latar dan contoh spec: [`reference.md`](reference.md).
 
