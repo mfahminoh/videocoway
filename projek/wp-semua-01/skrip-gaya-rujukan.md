@@ -170,3 +170,12 @@ User minta 10 sampel gaya motion graphic baru (bank `MG21–MG30`, `.claude/skil
 | 03 | Dalam tu, dia guna penapis RO, and ada air panas, sejuk dan suhu bilik. | Dalam tu, dia guna penapis *RO*, and ada air *panas*, *sejuk* dan *suhu bilik*. |
 | 04 | Jadi cantik dapat, nak minum air pun senang. | Jadi *cantik* dapat, nak minum air pun *senang*. |
 | 05 | Promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya. | Promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*. |
+
+## Semakan sebutan (28 Nov 2026)
+
+Transkripsi Gemini dibaiki dan 11 video (NP01, MG21–MG30) disemak dua kali. Perubahan:
+- **GZ01:** "Coway" disebut "Cuckoo". Teks TTS baris 02 ditukar kepada "Kowei Glaze…"; kapsyen kekal "Coway". Suara dijana semula.
+- **DZ01:** "Dazzie" disebut "Daisy". Teks TTS baris 02 ditukar kepada "Coway Dazi…". Suara dijana semula.
+- **NP03 baris 04:** "HEART" disebut "khas". VO dan kapsyen ditukar kepada "juruteknik Coway datang servis kat rumah ikut jadual"; "SERVIS HEART" kekal di skrin.
+- **NP02:** TTS tukar "budak kecik" → "budak-budak" dan "tak terus keluar" → "takkan keluar". Suara dijana semula, kini ikut skrip.
+- Video lain sepadan dengan skrip.

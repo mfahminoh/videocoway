@@ -51,8 +51,8 @@ V = {
         ("Korang boleh tengok Coway Neo Plus ni, sebab promo bulan ni dua puluh ringgit dah boleh pasang.",
          "Korang boleh tengok Coway *Neo Plus* ni, sebab promo bulan ni *RM20* dah boleh pasang."),
         ("Dia ada panas, sejuk, suhu bilik, and guna penapis RO.", "Dia ada *panas*, *sejuk*, *suhu bilik*, and guna penapis *RO*."),
-        ("Bila dah pasang, juruteknik HEART datang servis kat rumah ikut jadual.",
-         "Bila dah pasang, juruteknik *HEART* datang *servis kat rumah* ikut jadual."),
+        ("Bila dah pasang, juruteknik Coway datang servis kat rumah ikut jadual.",
+         "Bila dah pasang, juruteknik *Coway* datang *servis kat rumah* ikut jadual."),
         ("Kalau nak, WhatsApp saya sekarang, sebab promo ni untuk bulan ni je.",
          "Kalau nak, *WhatsApp saya* sekarang, sebab promo ni untuk *bulan ni je*."),
     ]),
@@ -77,7 +77,7 @@ V = {
     ]),
     "DZ01": ("dapur-kecik-kolaj", "MG27", "kolaj", [
         ("Dapur kecik, tapi nak air panas?", "Dapur *kecik*, tapi nak *air panas?*"),
-        ("Korang boleh tengok Coway Dazzie ni, sebab badan dia memang kecik, tak makan ruang.",
+        ("Korang boleh tengok Coway Dazi ni, sebab badan dia memang kecik, tak makan ruang.",
          "Korang boleh tengok Coway *Dazzie* ni, sebab badan dia memang *kecik*, tak makan ruang."),
         ("Tekan je, air panas terus keluar, tak payah tunggu cerek lagi.", "*Tekan je*, air panas *terus keluar*, tak payah tunggu cerek lagi."),
         ("Lagi satu, dia ada lima warna, Peach Pink, Mint Green, Ciel Blue, Pebble Gray dan Porcelain White.",
@@ -106,7 +106,7 @@ V = {
     ]),
     "GZ01": ("dapur-nampak-lain-line-art", "MG30", "lineart", [
         ("Nak dapur nampak lain sikit?", "Nak dapur nampak *lain sikit?*"),
-        ("Coway Glaze ni badan dia rupa kaca berkilat, so letak kat mana pun nampak kemas.",
+        ("Kowei Glaze ni badan dia rupa kaca berkilat, so letak kat mana pun nampak kemas.",
          "Coway *Glaze* ni badan dia rupa *kaca berkilat*, so letak kat mana pun nampak *kemas*."),
         ("Dalam tu, dia guna penapis RO, and ada air panas, sejuk dan suhu bilik.",
          "Dalam tu, dia guna penapis *RO*, and ada air *panas*, *sejuk* dan *suhu bilik*."),

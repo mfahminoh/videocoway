@@ -2,7 +2,9 @@
     python3 voiceover/transcribe_chunks.py videos/PA05/vo.wav 0 99 0.35 > videos/PA05/chunks.txt
 Then: python3 voiceover/align_chunks.py videos/PA05/vo.wav videos/PA05/lines.json videos/PA05/chunks.txt videos/PA05/segments.json
 """
-import base64, json, sys, urllib.request, subprocess, wave, time, numpy as np, imageio_ffmpeg
+import base64, json, os, sys, urllib.request, subprocess, wave, time, numpy as np, imageio_ffmpeg
+# Key sendiri jika ditetapkan (sama dengan gemini_tts.py); jika tidak, proxy persekitaran menyuntik key.
+HEADERS = {"Content-Type": "application/json", **({"x-goog-api-key": os.environ["GEMINI_API_KEY"]} if os.environ.get("GEMINI_API_KEY") else {})}
 f, lo, hi = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]); minp = float(sys.argv[4]) if len(sys.argv) > 4 else .4
 w = wave.open(f); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), "<i2")
 hop = sr // 100; n = len(x) // hop
@@ -28,9 +30,11 @@ body = json.dumps({"contents": [{"parts": parts}]}).encode()
 for i in range(25):
     m = ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.5-flash"][i % 4]
     try:
-        d = json.load(urllib.request.urlopen(urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=body, headers={"Content-Type": "application/json"}), timeout=180))
+        d = json.load(urllib.request.urlopen(urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=body, headers=HEADERS), timeout=180))
         txt = d["candidates"][0]["content"]["parts"][0]["text"]; break
     except Exception as e:
         print(m, e, file=sys.stderr); time.sleep(6 + i)
+else:
+    sys.exit("transkripsi gagal selepas 25 cubaan (lihat ralat di atas): semak GEMINI_API_KEY / kuota")
 for k, line in enumerate([l for l in txt.splitlines() if l.strip().startswith("Clip")]):
     print(f"{cuts[k]:6.2f}-{cuts[k+1]:6.2f}  {line}")

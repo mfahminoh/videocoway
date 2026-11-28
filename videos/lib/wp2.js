@@ -364,7 +364,7 @@
       if (t >= at('@03%30') && t < t4 + .4) { put(steam, { x: 520, y: 380, o: 1 - E.in(inv(t4 - .1, t4 + .2, t)) }); steam.querySelectorAll('path').forEach((p, i) => draw(p, E.ioQ(inv(at('@03%30') + i * .12, at('@03%30') + .5 + i * .12, t)))); } else hide(steam);
       if (t >= at('@03%55') && t < t4 + .4) { popIn(ket, t, at('@03%55'), 900, 1320, { r: -6, o: 1 - E.in(inv(t4 - .1, t4 + .2, t)) }); slap(ketT, at('@03%60'), 430, 1420, 2, t4); } else hide(ket, ketT);
       if (t >= t4 - .1) put(s5, { x: 540 + slide(t4, -1100), y: 330, r: -2, o: 1 - go }); else hide(s5);
-      const pos = [[230, 760], [540, 760], [850, 760], [385, 1140], [695, 1140]];
+      const pos = [[220, 760], [540, 760], [860, 760], [330, 1140], [750, 1140]];
       sw.forEach((d, i) => popIn(d, t, at(['@04%30', '@04%45', '@04%58', '@04%72', '@04%86'][i]), pos[i][0], pos[i][1], { o: 1 - go, r: i % 2 ? 4 : -4 }));
     };
   };

@@ -20,7 +20,14 @@ Skrip belum diluluskan atau tiada → berhenti dan guna `coway-skrip`. Jangan tu
 
 - **Python render:** guna `/Users/Fahmi/Claude/VideoCoway/.venv/bin/python` untuk `videos/build_video.py` dan `render.py` (ada Playwright dan `imageio_ffmpeg`). `python3` sistem tiada kedua-duanya.
 - **Panggilan Gemini (TTS, transkripsi):** tambah `SSL_CERT_FILE=/etc/ssl/cert.pem` di depan arahan (Python 3.14 gagal sahkan SSL tanpanya).
-- **Transkripsi Gemini (`transcribe_chunks.py`) gagal 403 sejak 24 Nov 2026**; TTS masih berfungsi. Selagi belum dibaiki, senaraikan nama model dan "Coway" untuk user dengar semasa review.
+- **Transkripsi:** `SSL_CERT_FILE=/etc/ssl/cert.pem <venv python> voiceover/transcribe_chunks.py videos/<ID>/vo.wav 0 99 0.35 > videos/<ID>/chunks.txt` (403 sebelum 28 Nov 2026 kerana skrip tak hantar `GEMINI_API_KEY`; dah dibaiki). Untuk pengesahan, ulang dengan jeda `0.6`: perkataan yang salah dalam **kedua-dua** transkrip ialah salah sebut sebenar, bukan salah dengar.
+- **Kamus sebutan TTS (Orus, 28 Nov 2026):** ubah lajur `text` sahaja, kapsyen kekal ejaan betul.
+  | Ditulis | Jadi | Tulis dalam `text` |
+  |---|---|---|
+  | Coway (kadang-kadang) | "Cuckoo" | `Kowei` (contoh GZ01) |
+  | Dazzie | "Daisy" | `Dazi` |
+  | HEART (servis) | "khas" | elak dalam VO ("juruteknik Coway datang servis"); letak "SERVIS HEART" di skrin |
+  | budak kecik / tak terus keluar | kadang-kadang ditukar TTS ("budak-budak", "takkan keluar") | jana semula sekali; biasanya betul pada cubaan kedua |
 - **Masa stills = masa video**, iaitu masa VO + `off` (0.3 s dalam `timing.js`). Elemen yang muncul pada `@02%55` kelihatan dalam still pada masa VO itu + 0.3 s.
 - **Gambar produk potong (PNG lut sinar) yang elok:** Neo Plus, Ombak, ICON ICE, AIS, Lucy Plus (`assets/img/wp-semua-01/`). Villaem 3 kecil (450 px); Dazzie, Cinnamon, Glaze tiada, jadi guna foto rasmi dalam bingkai (polaroid, kaca, HUD). Jangan guna gambar `*-product-spec.png` atau foto yang ada label ukuran mm/cm.
 **VO dulu, visual ikut masa VO.** Jangan bina animasi dulu kemudian "retime" ke suara.
