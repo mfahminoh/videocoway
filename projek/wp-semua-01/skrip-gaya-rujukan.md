@@ -108,3 +108,65 @@ Dalam video, baris 05 dan 06 digabung jadi satu baris VO kerana enjin `videos/li
 | OM03 | 5 | 54 | so, kalau |
 
 Video wajib ada `fine`: "*Tertakluk terma & syarat."
+
+## Tambahan 28 Nov 2026: 5 model lain untuk bank motion graphic MG21–MG30
+
+User minta 10 sampel gaya motion graphic baru (bank `MG21–MG30`, `.claude/skills/coway-video/formats/bank-mg.md`). Skrip NP02, NP03, OM01–OM03 kekal seperti di atas. Lima skrip di bawah ditulis semula dalam gaya rujukan yang sama, menggantikan V312, V313, DZ01, CN03 dan GZ01 dalam `skrip.md` jika diluluskan. Hook CN03 kekal "Air paip rumah sewa, berani minum?" (keputusan user 25 Nov).
+
+| Video | Gaya (MG) |
+|---|---|
+| NP02 | MG21 bandul |
+| OM01 | MG22 pancut |
+| OM02 | MG23 ledakan |
+| NP03 | MG24 kirakos |
+| V313 | MG25 paperclip |
+| OM03 | MG26 objekkata |
+| DZ01 | MG27 kolaj |
+| V312 | MG28 aurora |
+| CN03 | MG29 hud |
+| GZ01 | MG30 lineart |
+
+### V313 · MG25 paperclip
+| # | VO | Kapsyen |
+|---|---|---|
+| 01 | Rumah ramai orang, air minum cepat habis? | Rumah *ramai orang*, air minum *cepat habis?* |
+| 02 | Kalau macam tu, korang kena tengok Coway Villaem 3 ni, sebab jumlah tangki dia sebelas perpuluhan empat liter. | Kalau macam tu, korang kena tengok Coway *Villaem 3* ni, sebab jumlah tangki dia *11.4 liter*. |
+| 03 | Air suhu bilik enam perpuluhan satu liter, air panas dua perpuluhan tujuh, and air sejuk dua perpuluhan enam liter. | Air suhu bilik *6.1 liter*, air panas *2.7*, and air sejuk *2.6 liter*. |
+| 04 | Lagi satu, dia guna penapis RO, dan ada UV sekali. | Lagi satu, dia guna penapis *RO*, dan ada *UV* sekali. |
+| 05 | So kalau rumah korang ramai orang, promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya. | So kalau rumah korang ramai orang, promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*. |
+
+### V312 · MG28 aurora
+| # | VO | Kapsyen |
+|---|---|---|
+| 01 | Suhu air nak lain-lain setiap kali? | Suhu air nak *lain-lain* setiap kali? |
+| 02 | Coway Villaem 3 ni ada empat puluh lapan tetapan suhu dan isipadu, korang pilih je kat panel sentuh. | Coway *Villaem 3* ni ada *48 tetapan* suhu dan isipadu, korang pilih je kat *panel sentuh*. |
+| 03 | Sebab tu nak bancuh kopi ke, isi botol ke, tak payah agak-agak lagi. | Sebab tu nak bancuh *kopi* ke, isi *botol* ke, *tak payah agak-agak* lagi. |
+| 04 | And dia guna penapis RO dengan UV, dalam dua warna, Pebble Gray dan Porcelain White. | And dia guna penapis *RO* dengan *UV*, dalam *2 warna*, Pebble Gray dan Porcelain White. |
+| 05 | Promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya. | Promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*. |
+
+### DZ01 · MG27 kolaj
+| # | VO | Kapsyen |
+|---|---|---|
+| 01 | Dapur kecik, tapi nak air panas? | Dapur *kecik*, tapi nak *air panas?* |
+| 02 | Korang boleh tengok Coway Dazzie ni, sebab badan dia memang kecik, tak makan ruang. | Korang boleh tengok Coway *Dazzie* ni, sebab badan dia memang *kecik*, tak makan ruang. |
+| 03 | Tekan je, air panas terus keluar, tak payah tunggu cerek lagi. | *Tekan je*, air panas *terus keluar*, tak payah tunggu cerek lagi. |
+| 04 | Lagi satu, dia ada lima warna, Peach Pink, Mint Green, Ciel Blue, Pebble Gray dan Porcelain White. | Lagi satu, dia ada *5 warna*, Peach Pink, Mint Green, Ciel Blue, Pebble Gray dan Porcelain White. |
+| 05 | So kalau berkenan, promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya. | So kalau berkenan, promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*. |
+
+### CN03 · MG29 hud
+| # | VO | Kapsyen |
+|---|---|---|
+| 01 | Air paip rumah sewa, berani minum? | Air paip *rumah sewa*, *berani minum?* |
+| 02 | Kalau tak yakin, korang boleh pasang Coway Cinnamon ni, sebab dia guna penapis RO. | Kalau tak yakin, korang boleh pasang Coway *Cinnamon* ni, sebab dia guna penapis *RO*. |
+| 03 | Dia air suhu bilik je, dengan tangki lima liter. | Dia air *suhu bilik* je, dengan tangki *5 liter*. |
+| 04 | Nak ambil air pun senang, tekan butang dua ratus lima puluh, lima ratus ataupun seribu mililiter. | Nak ambil air pun senang, tekan butang *250*, *500* ataupun *1000 ml*. |
+| 05 | Promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya. | Promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*. |
+
+### GZ01 · MG30 lineart
+| # | VO | Kapsyen |
+|---|---|---|
+| 01 | Nak dapur nampak lain sikit? | Nak dapur nampak *lain sikit?* |
+| 02 | Coway Glaze ni badan dia rupa kaca berkilat, so letak kat mana pun nampak kemas. | Coway *Glaze* ni badan dia rupa *kaca berkilat*, so letak kat mana pun nampak *kemas*. |
+| 03 | Dalam tu, dia guna penapis RO, and ada air panas, sejuk dan suhu bilik. | Dalam tu, dia guna penapis *RO*, and ada air *panas*, *sejuk* dan *suhu bilik*. |
+| 04 | Jadi cantik dapat, nak minum air pun senang. | Jadi *cantik* dapat, nak minum air pun *senang*. |
+| 05 | Promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya. | Promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*. |

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Rumah ramai orang, air minum cepat habis?",
+  "cap": "Rumah *ramai orang*, air minum *cepat habis?*"
+ },
+ {
+  "id": "02",
+  "text": "Kalau macam tu, korang kena tengok Coway Villaem 3 ni, sebab jumlah tangki dia sebelas perpuluhan empat liter.",
+  "cap": "Kalau macam tu, korang kena tengok Coway *Villaem 3* ni, sebab jumlah tangki dia *11.4 liter*."
+ },
+ {
+  "id": "03",
+  "text": "Air suhu bilik enam perpuluhan satu liter, air panas dua perpuluhan tujuh, and air sejuk dua perpuluhan enam liter.",
+  "cap": "Air suhu bilik *6.1 liter*, air panas *2.7*, and air sejuk *2.6 liter*."
+ },
+ {
+  "id": "04",
+  "text": "Lagi satu, dia guna penapis RO, dan ada UV sekali.",
+  "cap": "Lagi satu, dia guna penapis *RO*, dan ada *UV* sekali."
+ },
+ {
+  "id": "05",
+  "text": "So kalau rumah korang ramai orang, promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "So kalau rumah korang ramai orang, promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*."
+ }
+]

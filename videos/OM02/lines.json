@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Air panas selalu tak cukup kat rumah?",
+  "cap": "Air panas selalu *tak cukup* kat rumah?"
+ },
+ {
+  "id": "02",
+  "text": "Kena cuba Coway Ombak ni. Sebab apa?",
+  "cap": "Kena cuba Coway *Ombak* ni. *Sebab apa?*"
+ },
+ {
+  "id": "03",
+  "text": "Sebab tangki air panas dia tiga perpuluhan empat liter, sekali isi.",
+  "cap": "Sebab tangki air panas dia *3.4 liter*, sekali isi."
+ },
+ {
+  "id": "04",
+  "text": "Air sejuk pun ada dua perpuluhan tiga liter, dan suhu bilik tujuh perpuluhan lapan liter.",
+  "cap": "Air sejuk pun ada *2.3 liter*, dan suhu bilik *7.8 liter*."
+ },
+ {
+  "id": "05",
+  "text": "So kalau rumah ramai orang, promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "So kalau rumah ramai orang, promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*."
+ }
+]

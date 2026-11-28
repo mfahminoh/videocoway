@@ -2,7 +2,7 @@
 
 Katalog gaya visual untuk video Coway. Pilih gaya ikut kod MG bila tulis `Format cadangan` dalam `skrip.md`.
 Halaman sampel (7 s setiap gaya, peribadi kepada user): https://claude.ai/artifact/GSjWSfH2p5YpDScU4x1Jq3
-Sasaran 30 gaya (keputusan user 28 Nov 2026). MG21–MG30 belum ada sampel; setiap satu dibina sebagai video explainer Coway.
+30 gaya (keputusan user 28 Nov 2026). MG21–MG30 dibina 28 Nov 2026 sebagai video explainer wp-semua-01 (`videos/wp_bank_batch.py`, babak dalam `videos/lib/wp2.js`).
 
 | Kod | Gaya | Kumpulan | Apa berlaku | Sesuai untuk | Contoh / sumber | Kos buat |
 |---|---|---|---|---|---|---|
@@ -26,17 +26,17 @@ Sasaran 30 gaya (keputusan user 28 Nov 2026). MG21–MG30 belum ada sampel; seti
 | MG18 | Listicle kad | Susun atur pakej | Kad 1-2-3 bertukar, satu ciri satu kad. | "3 sebab" | `AI03` | Cepat (enjin wp.js) |
 | MG19 | Dulu / sekarang | Susun atur pakej | Skrin dibelah; cara lama ditolak keluar oleh produk. | Ganti botol, cerek, ais plastik | `LP03` | Cepat (enjin wp.js) |
 | MG20 | Kata + foto | Susun atur pakej | Cip kata muncul satu-satu, foto produk sebenar. | Gaya skrip TikTok, demo ciri | `NP01` | Cepat (enjin wp.js) |
-| MG21 | Bandul tukar teks | Dirancang | Produk tergantung pada tali dan berayun; setiap ayunan tukar teks besar di belakang. | NP02 "check 3 benda ni" | Pinterest R1 (J) | Sederhana |
-| MG22 | Teks keluar dari produk | Dirancang | Teks 3D tebal keluar dari muncung macam air, dengan percikan. | OM01 isipadu panas/sejuk/bilik | Pinterest R2 (K) | Sederhana |
-| MG23 | Ledakan reveal | Dirancang | Cerek atau botol meletup jadi serpihan, produk muncul di tengah. | OM02 "air panas tak cukup?" | Pinterest R3 (L) | Berat (klip AI Veo/Flow) |
-| MG24 | Kira kos | Dirancang | Produk terapung, angka berpusing dari sebulan ke sehari. | NP03 "bajet ketat?" | Pinterest I1 (I) | Sederhana |
-| MG25 | Paperclip explainer | Dirancang | Kertas, klip dan carta ringkas macam papan nota. | RO vs Nanotrap | mg 19-paperclip | Berat (tulis tangan) |
-| MG26 | Objek dalam kata | Dirancang | Latar kelabu muda bersih; produk ganti satu huruf dalam kata besar, kamera masuk ke produk, kemudian senarai ciri muncul satu-satu dalam huruf serif condong. | OM03 geng kopi: cawan ganti huruf O, senarai panas · sejuk · mineral | Pinterest R5 | Sederhana |
-| MG27 | Kolaj | Dirancang | Kertas potong bersama gambar produk rasmi. | Rumah ada budak kecik | mg 06-collage | Berat (tulis tangan) |
-| MG28 | Aurora glass | Dirancang | Kaca lut sinar dengan cahaya aurora. | RO + UV Villaem 3 | mg 12-aurora-glass | Berat (tulis tangan) |
-| MG29 | HUD imbasan | Dirancang | Antara muka imbasan, garisan dan label teknikal. | Air paip rumah sewa (tanpa angka kesihatan) | mg 22-hud | Berat (tulis tangan) |
-| MG30 | Line art | Dirancang | Satu garisan melukis produk sedikit demi sedikit. | Glaze, Villaem 3 | mg 02-line-art | Berat (tulis tangan) |
+| MG21 | Bandul tukar teks | Bank baru | Produk tergantung pada tali dan berayun; setiap ayunan tukar teks besar di belakang. | Neo Plus: "check 3 benda ni" | `NP02` · Pinterest R1 | Cepat (wp2.js) |
+| MG22 | Teks keluar dari produk | Bank baru | Teks 3D tebal keluar dari muncung macam air, dengan percikan. | Ombak: isipadu panas / sejuk / bilik | `OM01` · Pinterest R2 | Cepat (wp2.js) |
+| MG23 | Ledakan reveal | Bank baru | Cerek atau botol meletup jadi serpihan, produk muncul di tengah. | Ombak: "air panas tak cukup?" (tanpa klip AI) | `OM02` · Pinterest R3 | Cepat (wp2.js) |
+| MG24 | Kira kos | Bank baru | Produk terapung, angka berpusing macam mesin slot sampai harga promo. | Neo Plus: "bajet ketat?" | `NP03` · Pinterest I1 | Cepat (wp2.js) |
+| MG25 | Paperclip explainer | Bank baru | Papan nota bergrid: nota kuning, polaroid berklip, cop dakwat dan carta bar. | Villaem 3: rumah ramai orang, carta tangki | `V313` · mg 19-paperclip | Cepat (wp2.js) |
+| MG26 | Objek dalam kata | Bank baru | Latar kelabu muda bersih; produk ganti satu huruf dalam kata besar, kamera masuk ke produk, kemudian senarai ciri muncul satu-satu dalam huruf serif condong. | Ombak: geng kopi, cawan ganti huruf O | `OM03` · Pinterest R5 | Cepat (wp2.js) |
+| MG27 | Kolaj | Bank baru | Torn paper, foto rasmi bertampal pita, pelekat bulat dan doodle. | Dazzie: dapur kecik, 5 warna | `DZ01` · mg 06-collage | Cepat (wp2.js) |
+| MG28 | Aurora glass | Bank baru | Latar gelap dengan aurora bergerak, kad kaca kabur dan teks gradien. | Villaem 3: 48 tetapan, RO + UV | `V312` · mg 12-aurora-glass | Sederhana (blur berat) |
+| MG29 | HUD imbasan | Bank baru | Antara muka imbasan: kurungan sudut, teks ditaip, garis imbas, gauge. | Cinnamon: air paip rumah sewa | `CN03` · mg 22-hud | Cepat (wp2.js) |
+| MG30 | Line art | Bank baru | Satu garisan melukis produk, kilauan kaca, ikon garisan dan tanda betul. | Glaze: kaca berkilat | `GZ01` · mg 02-line-art | Cepat (wp2.js) |
 
-Enjin: templat hype → `videos/remake.py`; infografik → `videos/build_video.py` (`scenes`); cerita foto → `videos/peti_ais.py`; gaya mg → `videos/<ID>/index.html` + `videos/lib/mg.js` ([mg-gaya.md](mg-gaya.md)); susun atur pakej → `videos/lib/wp.js` (`videos/wp_batch.py`, `videos/wp_np_batch.py`).
+Enjin: templat hype → `videos/remake.py`; infografik → `videos/build_video.py` (`scenes`); cerita foto → `videos/peti_ais.py`; gaya mg → `videos/<ID>/index.html` + `videos/lib/mg.js` ([mg-gaya.md](mg-gaya.md)); susun atur pakej → `videos/lib/wp.js` (`videos/wp_batch.py`, `videos/wp_np_batch.py`); bank baru MG21–MG30 → `videos/lib/wp2.js` (`videos/wp_bank_batch.py`, jenis babak `bandul pancut ledakan kirakos paperclip objekkata kolaj aurora hud lineart` + kad promo `end2`).
 Rujukan Pinterest R1–R3, R5 dan I1: lihat `projek/wp-semua-01/brief.md` (video asal tidak disimpan, hak cipta).
 MG26 asalnya Isometrik (mg 03-isometric); diganti dengan R5 atas permintaan user (28 Nov 2026).

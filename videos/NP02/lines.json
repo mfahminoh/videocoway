@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Ada budak kecik kat rumah? Check tiga benda ni.",
+  "cap": "Ada *budak kecik* kat rumah? Check *3 benda* ni."
+ },
+ {
+  "id": "02",
+  "text": "Satu, air panas dia ada child lock tau, so kalau budak tertekan, air panas tak terus keluar.",
+  "cap": "Satu, air panas dia ada *child lock* tau, so kalau budak tertekan, air panas *tak terus keluar*."
+ },
+ {
+  "id": "03",
+  "text": "Dua, nak panas, sejuk ataupun suhu bilik, semua ada dalam satu mesin.",
+  "cap": "Dua, nak *panas*, *sejuk* ataupun *suhu bilik*, semua ada dalam *satu mesin*."
+ },
+ {
+  "id": "04",
+  "text": "Tiga, dia ada Eco Mode untuk masa mesin tak guna.",
+  "cap": "Tiga, dia ada *Eco Mode* untuk masa mesin tak guna."
+ },
+ {
+  "id": "05",
+  "text": "Coway Neo Plus ni, promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "Coway *Neo Plus* ni, promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*."
+ }
+]

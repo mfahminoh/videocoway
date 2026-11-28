@@ -426,5 +426,5 @@
       wipes.forEach(w => drawSplat(w.d, t, start[w.i]));
     }, { caption: true });
   }
-  window.WP = { start, IMG };
+  window.WP = { start, IMG, S, h: { mk, put, hide, txt, glow, img, enterU, exitU, slam, popIn, bgLayer, button, iceField, drawIce } };
 })();

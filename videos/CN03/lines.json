@@ -1,0 +1,27 @@
+[
+ {
+  "id": "01",
+  "text": "Air paip rumah sewa, berani minum?",
+  "cap": "Air paip *rumah sewa*, *berani minum?*"
+ },
+ {
+  "id": "02",
+  "text": "Kalau tak yakin, korang boleh pasang Coway Cinnamon ni, sebab dia guna penapis RO.",
+  "cap": "Kalau tak yakin, korang boleh pasang Coway *Cinnamon* ni, sebab dia guna penapis *RO*."
+ },
+ {
+  "id": "03",
+  "text": "Dia air suhu bilik je, dengan tangki lima liter.",
+  "cap": "Dia air *suhu bilik* je, dengan tangki *5 liter*."
+ },
+ {
+  "id": "04",
+  "text": "Nak ambil air pun senang, tekan butang dua ratus lima puluh, lima ratus ataupun seribu mililiter.",
+  "cap": "Nak ambil air pun senang, tekan butang *250*, *500* ataupun *1000 ml*."
+ },
+ {
+  "id": "05",
+  "text": "Promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya.",
+  "cap": "Promo bulan ni *RM20* dah boleh pasang. *WhatsApp saya*."
+ }
+]
