@@ -85,8 +85,8 @@ def check(vid, max_s=None):
     words = len(text.split())
     if len(text) > TTS_MAX_CHARS:
         warn.append(f"skrip {len(text)} aksara > {TTS_MAX_CHARS} — TTS satu permintaan mungkin gagal; pendekkan")
-    if not 60 <= words <= 115:
-        warn.append(f"skrip {words} perkataan (sasaran 70–100 untuk 30–45 s)")
+    if not 40 <= words <= 115:
+        warn.append(f"skrip {words} perkataan (sasaran ±50–70 untuk 16–25 s; lebih panjang hanya jika brief benarkan)")
 
     # ---- spec.json ----
     mg = player == "mg"

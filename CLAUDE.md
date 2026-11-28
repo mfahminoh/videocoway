@@ -24,7 +24,10 @@ Satu skill satu langkah. Fail serahan dan struktur folder: [`projek/README.md`](
 `coway-riset` → `coway-persona-produk` → `coway-skrip` → `coway-video` → `coway-poster` → `coway-threads` → `coway-iklan` (guna `coway-onboarding-klien`, `coway-ads-audit`, `coway-ads-dashboard`)
 
 - Mula setiap sesi projek dengan membaca `projek/<kod>/README.md` (papan status), dan kemas kini papan tu sebelum tamat.
-- Video dihasilkan 10 sebatch. Batch seterusnya hanya selepas batch semasa diluluskan.
+- Skrip: `projek/<kod>/skrip.md` ialah sumber muktamad; user baca dan komen dalam Google Sheet (pautan dalam papan status). Lajur VO ikut "Gaya skrip video (VO)" dalam `coway-gaya-bahasa` (ayat bersambung gaya TikTok, keputusan user 28 Nov 2026). Jangan jana video untuk skrip yang belum diluluskan.
+- Gaya visual dipilih dari bank motion graphic `.claude/skills/coway-video/formats/bank-mg.md` (MG01–MG30, ada sampel).
+- Video: **1 video sampel dulu**, user luluskan gaya & suara, kemudian 10 sebatch. Batch seterusnya hanya selepas batch semasa diluluskan.
+- Render guna `/Users/Fahmi/Claude/VideoCoway/.venv/bin/python` (Playwright); butiran persediaan dalam skill `coway-video`.
 - Remake video TikTok (skrip sama, suara baru): `coway-remake` → `coway-video`. Satu batch remake = 1 video rujukan × 3 gaya berbeza (rawak).
 - Semua kerja di-commit dan digabung ke `main`.
 

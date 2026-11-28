@@ -42,6 +42,32 @@ Sampel kecil (1–7 mesej setiap iklan). Ia petanda, bukan bukti muktamad. Tapi 
 
 Peraturan fakta tetap terpakai (brand-guide, brief, `projek/*/brief.md`): harga yang disahkan sahaja, tiada dakwaan kesihatan/terlaris/bukti sosial palsu, `*Tertakluk terma & syarat.` di hujung.
 
+## Gaya skrip video (VO): ayat bersambung macam borak TikTok
+
+Keputusan user 28 Nov 2026, berdasarkan 5 video TikTok ejen yang user pilih ([`research/rujukan-tiktok-skrip-2026-11.md`](../../../research/rujukan-tiktok-skrip-2026-11.md)). Terpakai pada **lajur VO skrip video**. Primary text, headline dan poster kekal ikut 10 peraturan di atas (pendek).
+
+| Ukuran | Sasaran |
+|---|---|
+| Hook (baris 1) | ≤ 8 perkataan, soalan atau situasi pelanggan |
+| Ayat selepas hook | 10–17 perkataan (rujukan: purata 14, median 13). Ayat ≤ 5 perkataan hanya untuk soalan ("Sebab apa?") |
+| Kata hubung | Setiap ayat selepas hook ada sekurang-kurangnya satu: kalau, sebab, so, and, tapi, ataupun, lagi satu, manakala, barulah |
+| Kata ganti | "korang" untuk penonton, "saya" hanya dalam CTA. Tiada "aku" (bukan testimoni sebenar) |
+| Partikel | "ni" selepas nama produk / benda yang ditunjuk ("Coway Neo Plus ni", "butang ni"); memang, tau, je, pun secukupnya |
+| Panjang | 5 baris VO, ±50–70 perkataan, ±16–25 s. Panjang boleh lebih ikut kesesuaian (keputusan user 28 Nov 2026); jangan potong ayat semata-mata untuk kejar 20 s |
+
+Corak yang dipakai:
+1. **Kalau + keadaan, korang boleh + tindakan:** "Kalau rumah ramai orang, korang kena tengok Villaem 3 ni."
+2. **Tiga selari:** "Nak air panas boleh, air sejuk boleh, suhu bilik pun boleh."
+3. **Soal sendiri, jawab sendiri:** "Kena cuba Ombak ni. Sebab apa? Sebab tangki panas dia…"
+4. **Penyambung bila tukar ciri:** "Lagi satu, …", "Manakala …"
+5. **Listicle:** "Check tiga benda ni. Satu, … Dua, … Tiga, …"
+6. **CTA:** "So kalau nak pasang, promo bulan ni dua puluh ringgit dah boleh pasang. WhatsApp saya."
+
+✗ "Panas, sejuk, suhu bilik. Neo Plus." (cebisan brosur)
+✓ "Sebab Coway Neo Plus ni memang dah ada tiga suhu, and dia guna penapis RO."
+
+`semak_gaya.py` akan bagi 🟡 untuk ayat VO > 15 perkataan; untuk skrip video, 🟡 ni boleh kekal selagi ayat bunyi macam orang bercakap. 🔴 tetap mesti dibaiki.
+
 ## Frasa kaku → ganti
 
 Senarai penuh (sumber tunggal): `python3 .claude/skills/coway-gaya-bahasa/semak_gaya.py --senarai`. Yang paling kerap muncul dalam copy lama:

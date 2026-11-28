@@ -4,6 +4,7 @@ Output skill `coway-riset`. Satu fail satu topik, dengan tarikh dan sumber di ba
 
 | Fail | Isi |
 |---|---|
+| [`rujukan-tiktok-skrip-2026-11.md`](rujukan-tiktok-skrip-2026-11.md) | Gaya skrip 5 video TikTok ejen (Neo Plus, Ombak): perkataan setiap ayat, kata hubung, corak visual. Asas "Gaya skrip video" (28 Nov 2026) |
 | [`persona.md`](persona.md) | **Fail induk persona** (situasi membeli, status bukti). Dibaca oleh `coway-persona-produk` dan `coway-skrip`. |
 | [`peti-ais-coway-headline-research.md`](peti-ais-coway-headline-research.md) | Peti ais: frustrasi sebenar, keinginan, bank headline (13 Okt 2026) |
 | [`peti-ais-produk.md`](peti-ais-produk.md) | Peti ais: harga semua pelan, waranti kompressor 10 tahun, perkara perlu sahkan HQ (25 Okt 2026) |

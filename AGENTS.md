@@ -32,6 +32,10 @@ Ringkasnya: copy ditulis macam **ejen Coway WhatsApp kawan**. Kalau ejen tak aka
 9. Emoji maksimum 3: satu pada hook, satu-dua pada senarai.
 10. English yang orang Malaysia memang guna boleh (filter, promo, install, worth it, free, servis). Elak istilah marketing (premium experience, lifestyle, elevate).
 
+### Skrip video (lajur VO)
+
+Lajur VO skrip video ikut seksyen **"Gaya skrip video (VO)"** dalam `.claude/skills/coway-gaya-bahasa/SKILL.md` (keputusan user 28 Nov 2026): ayat bersambung macam borak TikTok, bukan cebisan brosur. Hook ≤ 8 perkataan; ayat lain 10–17 perkataan, setiap satu dengan kata hubung (kalau, sebab, so, and, tapi, ataupun, lagi satu); "korang" untuk penonton, "saya" dalam CTA sahaja. 5 baris, ±50–70 perkataan. Peraturan 3 di atas (±12 perkataan) terpakai untuk primary text, headline dan poster, bukan VO video.
+
 Frasa kaku yang mesti ditukar: `python3 .claude/skills/coway-gaya-bahasa/semak_gaya.py --senarai`.
 
 **4 bentuk copy yang menang** (contoh penuh dalam SKILL.md): A. Pendek (hook 2 bahagian → produk 1 ayat → harga → CTA), B. Dialog ("Abang, bila lagi nak pasang Coway?" 😂), C. Dulu / Sekarang, D. Cerita ejen (hanya cerita benar).

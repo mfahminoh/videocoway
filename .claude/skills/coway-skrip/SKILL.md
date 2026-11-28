@@ -37,14 +37,17 @@ Agihkan 10 skrip ke sudut brief (2–3 skrip setiap sudut) dan variasikan **jeni
 
 Setiap batch: sekurang-kurangnya 4 jenis hook berbeza dan 2 suara (lelaki/perempuan), supaya iklan boleh diuji.
 
-## 3. Struktur satu skrip (30–45 s, 70–100 perkataan)
+## 3. Struktur satu skrip (5 baris, ±50–70 perkataan, ±16–25 s)
 
-1. **Hook (≤ 3 s, baris 1):** situasi/soalan/angka dalam bahasa persona. Bukan salam, bukan nama sendiri, bukan nama produk dulu.
-2. **Pain / agitate (2–3 baris):** akibat yang persona rasa (duit, masa, malu, risau), guna frasa VoC.
-3. **Penyelesaian + mekanisme (2–3 baris):** produk + *kenapa* ia berfungsi (fakta brief).
-4. **Bukti / bantahan (1–2 baris):** servis HEART, lencana, angka, atau jawapan bantahan utama.
-5. **Tawaran:** harga RM yang disahkan (tiada peratus diskaun).
-6. **CTA:** "WhatsApp saya" (+ desakan masa jika promo bertarikh).
+Panjang ikut kesesuaian skrip (keputusan user 28 Nov 2026). Jangan potong ayat semata-mata untuk kejar 20 s; kalau brief projek tetapkan panjang lain, ikut brief.
+Lajur VO ikut **"Gaya skrip video (VO)"** dalam `coway-gaya-bahasa`: ayat bersambung macam borak TikTok (10–17 perkataan, kata hubung setiap ayat, "korang" + "ni"), bukan cebisan brosur.
+
+1. **Hook (baris 1, ≤ 8 perkataan):** situasi/soalan/angka dalam bahasa persona. Bukan salam, bukan nama sendiri, bukan nama produk dulu.
+2. **Produk + sebab (baris 2):** "Korang boleh tengok Coway X ni, sebab …" (fakta brief).
+3. **Ciri / demo (baris 3–4):** satu ciri satu ayat, disambung "Lagi satu…", "Manakala…", atau listicle "Satu, … Dua, …". Soal-jawab sendiri ("Sebab apa?") bila sesuai.
+4. **Tawaran + CTA (baris 5):** harga RM yang disahkan (tiada peratus diskaun), kemudian "WhatsApp saya".
+
+Video panjang (30–45 s) hanya bila brief minta: tambah baris pain/agitate dan bukti/bantahan (servis HEART, lencana) antara langkah 1 dan 2.
 
 Peraturan wajib:
 - Kita **ejen sah Coway** ("saya", "customer saya"). Bukan Coway Malaysia; tiada Careline 1800-888-111.
@@ -59,7 +62,7 @@ Peraturan wajib:
 
 Status: DRAF | DILULUSKAN <tarikh> · Brief: brief.md · Harga disahkan: <tarikh>
 
-| ID | Hook | Sudut | Jenis hook | Suara | Format cadangan | ±saat |
+| ID | Hook | Sudut | Jenis hook | Suara | Gaya (kod MG) | ±saat |
 |---|---|---|---|---|---|---|
 
 ---
@@ -77,10 +80,17 @@ CTA: … · Penafian: …
 - Lajur **VO** = teks TTS: nombor dalam perkataan ("lima puluh empat ringgit"), "Kowei" jika sebutan Coway bermasalah.
 - Lajur **Kapsyen** = teks skrin: angka, `*sorotan*`, "Coway".
 - ID video ikut konvensyen `coway-video` (kod produk 2 huruf + nombor, sambung dari `ls videos/`).
+- Lajur **Gaya (kod MG)** = satu kod dari bank motion graphic [`bank-mg.md`](../coway-video/formats/bank-mg.md) (MG01–MG30), ikut kod yang brief tetapkan. Dalam satu batch, variasikan gaya (jangan lebih 2 video satu kod) supaya iklan boleh diuji.
+- **`skrip.md` sahaja sumber muktamad.** Second opinion (Codex) dan draf gaya lain ditulis dalam fail berasingan, tapi baris yang diterima mesti dimasukkan ke `skrip.md` sebelum video dijana.
 
-## 5. Kelulusan (sekali sebatch)
+## 5. Second opinion & kelulusan (sekali sebatch)
 
-Tunjuk user jadual ringkasan (10 hook) dalam chat, dengan skrip penuh dalam fail. Minta **satu** kelulusan. Ubah ikut komen, tukar status kepada `DILULUSKAN <tarikh>`, kemas kini papan status, commit.
-Jika user dah kata "terus buat video", luluskan sendiri dan teruskan ke `coway-video`.
+1. **Second opinion Codex (pilihan):** `codex exec --sandbox workspace-write "..." < /dev/null`, output dalam `projek/<kod>/skrip-codex.md`. Masukkan hanya baris yang user setuju ke `skrip.md`.
+2. **Semak:** `semak_gaya.py` (tiada 🔴) dan fakta/harga ikut brief.
+3. **Review dalam Google Sheet** (cara user baca skrip, 27 Nov 2026): satu baris satu video, lajur VO bernombor, teks skrin, visual, gaya MG, "Keputusan awak" (Belum baca / OK / Perlu ubah) dan "Komen awak". Satu tab sebatch. Pautan sheet dalam `projek/<kod>/README.md`. Setiap kali `skrip.md` berubah, kemas kini sheet.
+4. **Kelulusan:** minta **satu** kelulusan dalam chat. Baca lajur keputusan & komen dalam sheet, ubah ikut komen, tukar status kepada `DILULUSKAN <tarikh>`, kemas kini papan status, commit.
+5. **Jangan jana video untuk skrip yang belum diluluskan.** Jika user kata "terus buat video", itu kelulusan; catat dalam `skrip.md`.
+
+Langkah seterusnya ialah `coway-video`, yang bermula dengan **1 video sampel** sebelum batch penuh.
 
 Batch 2 (11–20) ditulis hanya selepas batch 1 siap video dan diluluskan. Gunakan keputusan review / data iklan batch 1: lebih banyak variasi untuk hook dan sudut yang menang.

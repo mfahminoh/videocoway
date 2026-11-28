@@ -45,7 +45,7 @@ Pilih **1 produk utama** (2 jika pakej Combo). Tulis 3–5 **sudut** untuk batch
 - **Bantahan** yang perlu dijawab.
 - **Bukti** yang boleh ditunjuk (klip, gambar, servis HEART, lencana).
 
-Format video dicadangkan ikut sudut (keputusan akhir di `coway-video`): motion graphic (`scenes`/`hype`), cerita emosi (`story` + Seedream), Seedance, Veo/Google Flow, presenter/UGC.
+Gaya visual: pilih **kod MG** dari bank [`bank-mg.md`](../coway-video/formats/bank-mg.md) (MG01–MG30, ada sampel video) untuk setiap video dalam pelan brief, supaya skrip ditulis untuk gaya itu dari awal. Rujukan luar baru (pin Pinterest, video TikTok): analisis gaya disimpan dalam `research/rujukan-*.md` (ukuran & corak sahaja, tiada transkrip/video, hak cipta), dan gaya baru yang dibina ditambah ke `bank-mg.md`.
 
 ## 5. Harga & promo
 

@@ -14,6 +14,15 @@ Remake video TikTok (satu skrip, 3 gaya): input ialah `projek/<kod>/storyboard.j
 Skrip belum diluluskan atau tiada → berhenti dan guna `coway-skrip`. Jangan tulis atau ubah sudut di sini; ubah kecil (pendekkan baris, betulkan sebutan) dibenarkan dan dicatat dalam `skrip.md`.
 
 **Satu batch = 10 video.** Batch seterusnya hanya selepas batch ini diluluskan dalam review.
+**Sampel 1 video dulu.** Untuk projek atau gaya baru, jana satu video penuh (VO → stills → render), tunjuk user, dan dapatkan kelulusan gaya & suara sebelum batch penuh (contoh NP01, 28 Nov 2026).
+
+## Persediaan (Mac user)
+
+- **Python render:** guna `/Users/Fahmi/Claude/VideoCoway/.venv/bin/python` untuk `videos/build_video.py` dan `render.py` (ada Playwright dan `imageio_ffmpeg`). `python3` sistem tiada kedua-duanya.
+- **Panggilan Gemini (TTS, transkripsi):** tambah `SSL_CERT_FILE=/etc/ssl/cert.pem` di depan arahan (Python 3.14 gagal sahkan SSL tanpanya).
+- **Transkripsi Gemini (`transcribe_chunks.py`) gagal 403 sejak 24 Nov 2026**; TTS masih berfungsi. Selagi belum dibaiki, senaraikan nama model dan "Coway" untuk user dengar semasa review.
+- **Masa stills = masa video**, iaitu masa VO + `off` (0.3 s dalam `timing.js`). Elemen yang muncul pada `@02%55` kelihatan dalam still pada masa VO itu + 0.3 s.
+- **Gambar produk potong (PNG lut sinar) yang elok:** Neo Plus, Ombak, ICON ICE, AIS, Lucy Plus (`assets/img/wp-semua-01/`). Villaem 3 kecil (450 px); Dazzie, Cinnamon, Glaze tiada, jadi guna foto rasmi dalam bingkai (polaroid, kaca, HUD). Jangan guna gambar `*-product-spec.png` atau foto yang ada label ukuran mm/cm.
 **VO dulu, visual ikut masa VO.** Jangan bina animasi dulu kemudian "retime" ke suara.
 
 ## Format
@@ -28,7 +37,7 @@ Skrip belum diluluskan atau tiada → berhenti dan guna `coway-skrip`. Jangan tu
 
 Gaya `hype` boleh guna gambar latar penuh: `{"image": "<kod>/a_hook.jpg", "color": "k-ink", "shade": true}` (`shade` menggelapkan atas & bawah supaya teks jelas, sama seperti `scenes`).
 
-Ikut "Format cadangan" dalam `skrip.md`; variasikan dalam satu batch supaya iklan boleh diuji. Format baru (contohnya 3D) ditambah sebagai fail dalam `formats/`.
+**Bank gaya:** [`formats/bank-mg.md`](formats/bank-mg.md) menyenaraikan 30 gaya (MG01–MG30) dengan sampel video dan enjin setiap satu. Ikut lajur "Gaya (kod MG)" dalam `skrip.md`; variasikan dalam satu batch supaya iklan boleh diuji. Gaya MG14–MG30 guna enjin `videos/lib/wp.js` + `videos/lib/wp2.js`: tulis konfigurasi babak dalam skrip batch Python (corak `videos/wp_bank_batch.py`: babak gaya `span: 4` + kad promo `end2`), bukan `index.html` tulis tangan. Enjin ini terima tepat 5 baris VO. Format baru (contohnya 3D) ditambah sebagai fail dalam `formats/`.
 Katalog semua gaya dengan sampel: [`formats/bank-mg.md`](formats/bank-mg.md) (MG01–MG30).
 Format `mg`: langkah 1, 3 dan 4 di bawah diganti dengan langkah dalam [`formats/mg-gaya.md`](formats/mg-gaya.md) (cue sheet dalam `spec.json`, halaman `index.html`, stills dengan `render.py`). Langkah 2 (VO), 5 dan 6 kekal sama.
 Rujukan elemen, latar dan contoh spec: [`reference.md`](reference.md).
