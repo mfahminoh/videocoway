@@ -1,0 +1,284 @@
+{
+ "slug": "convertible-zone-551l",
+ "voice": "Orus",
+ "style": "Speak in Bahasa Melayu with a natural Malaysian (Kuala Lumpur) accent, like a friendly Malaysian guy sharing a tip on TikTok. Malaysian Malay pronunciation and intonation, not Indonesian. Relaxed, upbeat, fairly quick. Pronounce the English words Convertible Zone, fridge and freezer clearly in English, and read every word exactly as written",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": {
+    "clip": "peti-ais-cz-01_full",
+    "c0": 0,
+    "c1": 4.98,
+    "color": "navy",
+    "shade": false
+   }
+  },
+  {
+   "at": "@02",
+   "bg": "navy"
+  },
+  {
+   "at": "@03",
+   "bg": {
+    "clip": "peti-ais-cz-01_veg",
+    "c0": 0,
+    "c1": 4.45,
+    "color": "navy",
+    "shade": false
+   }
+  },
+  {
+   "at": "@04",
+   "bg": {
+    "clip": "peti-ais-cz-01_freeze",
+    "c0": 0,
+    "c1": 3.95,
+    "color": "navy",
+    "shade": false
+   }
+  },
+  {
+   "at": "@05",
+   "bg": {
+    "clip": "peti-ais-cz-01_drinks",
+    "c0": 0,
+    "c1": 4.33,
+    "color": "navy",
+    "shade": false
+   }
+  },
+  {
+   "at": "@06",
+   "bg": "navy"
+  },
+  {
+   "at": "@08",
+   "bg": "blue"
+  }
+ ],
+ "els": [
+  {
+   "type": "banner",
+   "in": 0,
+   "out": "@02",
+   "top": 230,
+   "html": "PERNAH DENGAR<br><em>CONVERTIBLE ZONE?</em>"
+  },
+  {
+   "type": "banner",
+   "in": "@02",
+   "out": "@03",
+   "top": 230,
+   "html": "COWAY <em>MULTI-DOOR</em> 4 PINTU"
+  },
+  {
+   "type": "photo",
+   "in": "@02",
+   "out": "@03",
+   "top": 420,
+   "left": 90,
+   "w": 900,
+   "h": 923,
+   "src": "../../assets/img/peti-ais-cz-01/cz_plain.jpg"
+  },
+  {
+   "type": "photo",
+   "in": "@02%45",
+   "out": "@03",
+   "top": 420,
+   "left": 90,
+   "w": 900,
+   "h": 923,
+   "src": "../../assets/img/peti-ais-cz-01/cz_highlight.jpg",
+   "float": false
+  },
+  {
+   "type": "chips",
+   "in": "@02%10",
+   "out": "@03",
+   "top": 1400,
+   "items": [
+    {
+     "text": "4 PINTU",
+     "color": "#fff",
+     "at": "@02%10"
+    },
+    {
+     "text": "551L",
+     "color": "#fff",
+     "at": "@02%25"
+    },
+    {
+     "text": "1 PINTU TUKAR FUNGSI",
+     "color": "#ffd23f",
+     "at": "@02%50"
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "in": "@03",
+   "out": "@04",
+   "top": 230,
+   "html": "MOD <em>FRIDGE</em>"
+  },
+  {
+   "type": "led",
+   "in": "@03%30",
+   "out": "@04",
+   "top": 1440,
+   "items": [
+    {
+     "num": "3",
+     "unit": "°C",
+     "label": "SAYUR & BUAH · 5→3°C",
+     "at": "@03%30"
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "in": "@04",
+   "out": "@05",
+   "top": 230,
+   "html": "MOD <em>FREEZER</em>"
+  },
+  {
+   "type": "led",
+   "in": "@04%45",
+   "out": "@05",
+   "top": 1440,
+   "items": [
+    {
+     "num": "-20",
+     "unit": "°C",
+     "label": "BORONG IKAN · −8→−20°C",
+     "at": "@04%45"
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "in": "@05",
+   "out": "@06",
+   "top": 230,
+   "html": "MOD <em>MINUMAN</em>"
+  },
+  {
+   "type": "led",
+   "in": "@05%30",
+   "out": "@06",
+   "top": 1440,
+   "items": [
+    {
+     "num": "0",
+     "unit": "°C",
+     "label": "AIR TETAMU · 2→0°C",
+     "at": "@05%30"
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "in": "@06",
+   "out": "@07",
+   "top": 230,
+   "html": "MOD <em>SIMPANAN SINGKAT</em>"
+  },
+  {
+   "type": "photo",
+   "in": "@06",
+   "out": "@07",
+   "top": 380,
+   "left": 220,
+   "w": 640,
+   "h": 640,
+   "src": "../../assets/img/coway_fridge/551_drawers.jpg"
+  },
+  {
+   "type": "led",
+   "in": "@06%40",
+   "out": "@07",
+   "top": 1120,
+   "items": [
+    {
+     "num": "-7",
+     "unit": "°C",
+     "label": "MASAK ESOK / LUSA · −1→−7°C",
+     "at": "@06%40"
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "in": "@07",
+   "out": "@08",
+   "top": 230,
+   "html": "1 PINTU · <em>4 MOD</em>"
+  },
+  {
+   "type": "photo",
+   "in": "@07",
+   "out": "@08",
+   "top": 360,
+   "left": 260,
+   "w": 560,
+   "h": 574,
+   "src": "../../assets/img/peti-ais-cz-01/cz_highlight.jpg"
+  },
+  {
+   "type": "grid",
+   "in": "@07%10",
+   "out": "@08",
+   "top": 1000,
+   "items": [
+    {
+     "big": "3°C",
+     "small": "SAYUR & BUAH",
+     "at": "@07%10"
+    },
+    {
+     "big": "0°C",
+     "small": "MINUMAN",
+     "at": "@07%25"
+    },
+    {
+     "big": "−7°C",
+     "small": "MASAK ESOK",
+     "at": "@07%40"
+    },
+    {
+     "big": "−20°C",
+     "small": "BORONG IKAN",
+     "at": "@07%55"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "in": "@08",
+   "out": null,
+   "top": 170,
+   "left": 300,
+   "w": 480,
+   "h": 492,
+   "src": "../../assets/img/peti-ais-cz-01/cz_highlight.jpg"
+  },
+  {
+   "type": "cta",
+   "in": "@08",
+   "top": 700,
+   "ticks": [
+    "BAYAR RM20 × 7 BULAN PERTAMA*",
+    "KEMUDIAN 551L RM99 SEBULAN",
+    "HANTAR & PASANG PERCUMA"
+   ],
+   "button": "WhatsApp saya",
+   "btnAt": "@08%40",
+   "fine": "*Promosi rebat: bayar RM20 sebulan untuk 7 bulan pertama, kemudian RM84 (715L) / RM99 (551L), pelan HEART Service 7 tahun, termasuk SST. Hantar &amp; pasang percuma seluruh Malaysia. Promosi terhad, tertakluk terma &amp; syarat Coway."
+  }
+ ],
+ "cap": false,
+ "theme": "coway",
+ "brand": "COWAY"
+}
